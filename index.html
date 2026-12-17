@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Saturday in the Taipei park — 一起來聽讀吧。Mr.Children Tour 2026 台北小巨蛋場歌單解析：逐首解說與關鍵歌詞中譯，附 Spotify 連結（連過去可聽完整首，免費版有廣告）與官方 YouTube 連結。">
+<link rel="icon" href="data:,">
+<title>Saturday in the Taipei park｜一起來聽讀吧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#e9efe6; --surface:#ffffff; --surface2:#f2f6f0; --ink:#16211a; --muted:#3f5045;
+    --line:#b9c8b8; --accent:#0c5a35; --accent-ink:#ffffff; --amber:#7a3d00;
+    --serif:"Noto Serif TC","Noto Serif JP",serif; --sans:"Noto Sans TC",system-ui,sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0e130e; --surface:#1a211a; --surface2:#212a21; --ink:#f2f6f1; --muted:#c3d2c4;
+      --line:#46584a; --accent:#63cf96; --accent-ink:#08130c; --amber:#ffb85c; }
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans);
+    line-height:1.75; padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)); }
+  img { max-width:100%; display:block; }
+  a { color:var(--accent); }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 20px; }
+
+  header.hero { padding:44px 0 4px; }
+  .hero-kicker { color:var(--accent); font-weight:700; letter-spacing:.14em; font-size:.85rem; margin:0 0 10px; }
+  h1 { font-family:var(--serif); font-weight:900; font-size:clamp(2.4rem,7vw,4.2rem); line-height:1.15; letter-spacing:.01em; margin:0; overflow-wrap:anywhere; }
+  .hero-sub { font-family:var(--serif); font-weight:700; font-size:clamp(1.25rem,3.5vw,1.6rem); color:var(--amber); margin:10px 0 0; }
+  .welcome { max-width:46em; margin:18px 0 4px clamp(0px,4vw,48px);
+    background:var(--surface); border:1px solid var(--line); border-radius:16px;
+    padding:clamp(22px,4vw,34px) clamp(22px,4.5vw,40px);
+    font-family:var(--serif); font-size:1.05rem; line-height:1.95; }
+  .welcome p { margin:0 0 1.4em; }
+  .welcome p:last-child { font-weight:700; margin-bottom:0; }
+  .hero-meta { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 0; padding:0; list-style:none; }
+  .hero-meta li { background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:4px 14px; font-size:.9rem; }
+
+  nav.index { padding:34px 0 6px; }
+  nav.index h2, .rest h2 { font-family:var(--serif); font-size:1.45rem; margin:0 0 4px; }
+  .index-sub { color:var(--muted); margin:0 0 16px; font-size:.95rem; }
+  .index-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; }
+  .index-item { display:flex; gap:12px; align-items:center; background:var(--surface); border:1px solid var(--line);
+    border-radius:14px; padding:10px 14px 10px 10px; text-decoration:none; color:var(--ink); min-height:64px; }
+  .index-item img { width:52px; height:52px; object-fit:cover; border-radius:9px; flex:none; }
+  .index-num { font-family:var(--serif); font-weight:700; color:var(--accent); font-size:1.05rem; }
+  .index-text { display:flex; flex-direction:column; line-height:1.45; min-width:0; }
+  .index-text strong { font-family:var(--serif); font-size:1rem; overflow-wrap:anywhere; }
+  .index-text small { color:var(--muted); font-size:.82rem; }
+
+  .song { display:grid; grid-template-columns:360px 1fr; gap:36px; padding:52px 0 8px;
+    border-top:1px solid var(--line); margin-top:44px; scroll-margin-top:16px; }
+  .song-media { align-self:start; position:sticky; top:20px; }
+  .post-img { border-radius:16px; width:100%; }
+  /* 第 1 首是直式圖，同寬會比其他橫式圖高出近一倍，縮小置中保持份量一致 */
+  #song-1 .post-img { width:auto; max-width:min(100%,240px); margin-inline:auto; }
+  .song-meta { display:flex; flex-wrap:wrap; gap:8px 16px; color:var(--muted); margin:0; font-size:.92rem; }
+  .song-num { color:var(--accent); font-weight:700; }
+  .song h2 { font-family:var(--serif); font-size:clamp(1.7rem,4.5vw,2.4rem); line-height:1.3; margin:6px 0 0; overflow-wrap:anywhere; }
+  .title-zh { font-family:var(--serif); font-size:1.15rem; color:var(--amber); font-weight:700; margin:2px 0 10px; }
+  .note { color:var(--muted); margin:0 0 16px; font-size:.95rem; }
+  .listen { display:flex; flex-wrap:wrap; align-items:center; gap:10px 18px; margin-bottom:8px; }
+  .listen-link { font-weight:500; padding:8px 2px; }
+  .preview-btn { font:inherit; font-weight:700; color:var(--accent-ink); background:var(--accent);
+    border:0; border-radius:999px; padding:8px 16px; cursor:pointer; min-height:40px; }
+  .preview-btn:hover { filter:brightness(1.08); }
+  .preview-embed { margin:4px 0 16px; max-width:560px; }
+  .preview-embed iframe { width:100%; height:152px; border:0; border-radius:12px; display:block; }
+  .post p { margin:0 0 1em; max-width:42em; }
+  .post p:last-child { font-family:var(--serif); font-weight:700; }
+  .song h3 { font-family:var(--serif); font-size:1.15rem; margin:28px 0 10px; }
+  .key-lines { list-style:none; margin:0; padding:0; background:var(--surface); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  .key-lines li { display:grid; grid-template-columns:1fr 1fr; gap:6px 24px; padding:11px 18px; }
+  .key-lines li + li { border-top:1px solid var(--line); }
+  .key-lines .ja { font-family:var(--serif); }
+  .key-lines .zh { color:var(--muted); }
+  @media (max-width:820px) {
+    .song { grid-template-columns:1fr; gap:20px; padding-top:38px; }
+    .song-media { position:static; }
+    .post-img { max-height:70vh; object-fit:cover; }
+    .key-lines li { grid-template-columns:1fr; gap:2px; }
+  }
+
+  .album-line { display:flex; align-items:center; gap:14px; margin-bottom:2px; }
+  .album-thumb { width:64px; height:64px; object-fit:cover; border-radius:10px; border:1px solid var(--line); flex:none; }
+  .album-line .song-meta { flex-direction:column; gap:2px; }
+  .album-name { color:var(--ink); font-weight:700; }
+  .back-index { margin:26px 0 0; }
+  .back-index a { display:inline-block; padding:8px 2px; font-weight:700; }
+  a:focus-visible, .preview-btn:focus-visible { outline:3px solid var(--amber); outline-offset:2px; border-radius:6px; }
+  .rest { border-top:1px solid var(--line); margin-top:56px; padding:40px 0 8px; }
+  .rest ul { list-style:none; margin:14px 0 0; padding:0; display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:12px; }
+  .rest li { display:flex; align-items:center; gap:12px; background:var(--surface);
+    border:1px solid var(--line); border-radius:14px; padding:12px 14px; }
+  .rest .album-thumb { width:52px; height:52px; border-radius:8px; }
+  .rest-main { display:flex; flex-direction:column; line-height:1.45; min-width:0; flex:1; }
+  .rest-title { font-family:var(--serif); font-weight:700; overflow-wrap:anywhere; }
+  .rest small { color:var(--muted); }
+  .rest-links { display:flex; flex-wrap:wrap; gap:2px 14px; margin-top:4px; font-size:.9rem; }
+  .rest-links a { padding:4px 0; font-weight:700; }
+  .rest-num { font-family:var(--serif); font-weight:700; color:var(--accent); }
+  .encore { font-size:.78rem; font-weight:700; color:var(--amber); border:1.5px solid var(--amber);
+    border-radius:999px; padding:0 9px; white-space:nowrap; align-self:flex-start; }
+  @media (max-width:480px) { .rest ul { grid-template-columns:1fr; } }
+  footer { color:var(--muted); font-size:.88rem; padding:36px 0 48px; }
+  footer p { margin:0 0 6px; max-width:46em; }
+  .end-credit { margin-top:44px; padding-top:32px; border-top:1px solid var(--line); text-align:center; }
+  .end-credit .credit-logo { display:flex; justify-content:center; margin-bottom:10px; opacity:.55; }
+  .end-credit .credit-name { font-family:var(--serif); font-weight:700; font-size:1.15rem; color:var(--ink); margin:0 0 6px; max-width:none; }
+  .end-credit .credit-line { margin:0 auto; font-size:.9rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <p class="hero-kicker">MR.CHILDREN 歌單解析</p>
+    <h1 lang="en">Saturday in the Taipei park</h1>
+    <p class="hero-sub">一起來聽讀吧。</p>
+    <ul class="hero-meta">
+      <li>2026 年 12 月 26 日（六）17:00 · 台北小巨蛋</li>
+      <li>15:30 入場</li>
+    </ul>
+    <blockquote class="welcome">
+      <p>很熟以前的ミスチル的你，<br>
+      還記得那些旋律吧。<br>
+      只是日子一直往前走，<br>
+      有些歌，慢慢就走散了。</p>
+      <p>近幾年的歌詞裡，<br>
+      他們看世界的方式還在。<br>
+      年紀大了，腳步輕了，<br>
+      還是想把今天好好活下去。</p>
+      <p>這次演唱會橫濱的歌單，快一半是《産声》的新歌。<br>
+      去之前，一首一首，<br>
+      先跟它們打一聲招呼。</p>
+      <p>不用急著變熟。<br>
+      多聽幾次，總會在某個地方，<br>
+      突然聽懂一句話。<br>
+      看完歌詞，又可以重新再愛上一次 Mr.Children。<br>
+      一起來這個 Innocent world。</p>
+    </blockquote>
+  </header>
+
+  <nav class="index" id="index" aria-label="歌單目錄">
+    <p class="index-sub">依演唱會歌單順序，點歌名跳到該首解析。第 13–24 首在頁尾，先放聆聽連結。</p>
+    <div class="index-grid">
+      <a class="index-item" href="#song-1">
+        <img src="assets/img-01.webp" alt="" loading="lazy">
+        <span class="index-num">01</span>
+        <span class="index-text"><strong lang="ja">キングスネークの憂鬱</strong><small>王蛇的憂鬱 · 《産声》2026</small></span>
+      </a>
+      <a class="index-item" href="#song-2">
+        <img src="assets/img-02.webp" alt="" loading="lazy">
+        <span class="index-num">02</span>
+        <span class="index-text"><strong lang="ja">FIGHT CLUB</strong><small>鬥陣俱樂部 · 《REFLECTION》2015</small></span>
+      </a>
+      <a class="index-item" href="#song-3">
+        <img src="assets/img-03.webp" alt="" loading="lazy">
+        <span class="index-num">03</span>
+        <span class="index-text"><strong lang="ja">ファスナー</strong><small>拉鍊 · 《IT&#x27;S A WONDERFUL WORLD》2002</small></span>
+      </a>
+      <a class="index-item" href="#song-4">
+        <img src="assets/img-04.webp" alt="" loading="lazy">
+        <span class="index-num">04</span>
+        <span class="index-text"><strong lang="ja">くるみ -for the film- 幸福な食卓</strong><small>胡桃 · 《シフクノオト》2004</small></span>
+      </a>
+      <a class="index-item" href="#song-5">
+        <img src="assets/img-05.webp" alt="" loading="lazy">
+        <span class="index-num">05</span>
+        <span class="index-text"><strong lang="ja">Saturday</strong><small>星期六 · 《産声》2026</small></span>
+      </a>
+      <a class="index-item" href="#song-6">
+        <img src="assets/img-06.webp" alt="" loading="lazy">
+        <span class="index-num">06</span>
+        <span class="index-text"><strong lang="ja">youthful days</strong><small>青春歲月 · 《IT&#x27;S A WONDERFUL WORLD》2002</small></span>
+      </a>
+      <a class="index-item" href="#song-7">
+        <img src="assets/img-07.webp" alt="" loading="lazy">
+        <span class="index-num">07</span>
+        <span class="index-text"><strong lang="ja">ウスバカゲロウ</strong><small>薄翅蜉蝣 · 《産声》2026</small></span>
+      </a>
+      <a class="index-item" href="#song-8">
+        <img src="assets/img-08.webp" alt="" loading="lazy">
+        <span class="index-num">08</span>
+        <span class="index-text"><strong lang="ja">Glastonbury</strong><small>格拉斯頓伯里 · 《産声》2026</small></span>
+      </a>
+      <a class="index-item" href="#song-9">
+        <img src="assets/img-09.webp" alt="" loading="lazy">
+        <span class="index-num">09</span>
+        <span class="index-text"><strong lang="ja">ロードムービー</strong><small>公路電影 · 《Q》2000</small></span>
+      </a>
+      <a class="index-item" href="#song-10">
+        <img src="assets/img-10.webp" alt="" loading="lazy">
+        <span class="index-num">10</span>
+        <span class="index-text"><strong lang="ja">平熱</strong><small>平常體溫 · 《産声》2026</small></span>
+      </a>
+      <a class="index-item" href="#song-11">
+        <img src="assets/img-11.webp" alt="" loading="lazy">
+        <span class="index-num">11</span>
+        <span class="index-text"><strong lang="ja">禁断の実</strong><small>禁忌的果實 · 《産声》2026</small></span>
+      </a>
+      <a class="index-item" href="#song-12">
+        <img src="assets/img-12.webp" alt="" loading="lazy">
+        <span class="index-num">12</span>
+        <span class="index-text"><strong lang="ja">進化論</strong><small>進化論 · 《REFLECTION》2015</small></span>
+      </a>
+    </div>
+  </nav>
+
+  <article class="song" id="song-1">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-01.webp" alt="〈キングスネークの憂鬱〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 1 首</span><span class="album-name">《産声》· 2026</span></p></div>
+      <h2 lang="ja">キングスネークの憂鬱</h2>
+      <p class="title-zh">王蛇的憂鬱</p>
+      <p class="note">2026 年 3 月 25 日發行的第 22 張專輯《産声》開場曲。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="05C9CerCZPIjF1TFrgex95" aria-expanded="false" aria-controls="preview-1">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/05C9CerCZPIjF1TFrgex95" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+        <a class="listen-link" href="https://www.youtube.com/watch?v=eRQriW8-U1Y" target="_blank" rel="noopener">YouTube 官方音源 ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-1" hidden></div>
+      <div class="post"><p>新專輯《産声》的開場曲。腦袋像融化的冰淇淋一樣無聊，自己是個沒什麼武器好誇耀的普通人，像台民生機器一樣被消費著。</p>
+<p>但歌裡說，你心裡住著一條沒被發現的巨大王蛇。Kingsnake 吃別的蛇，對毒液免疫，自己卻沒有毒，靠纏繞取勝。覺得自己什麼都沒有的人，心裡其實藏著頂級的力量。</p>
+<p>結尾連喊三聲：「動き出せ」「踊り出せ」「解き放て」。動起來，跳起來，解放吧。</p>
+<p>總覺得自己沒什麼特別的，但也許只是還沒發現，心裡那條蛇早就住在那裡了。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">脳味噌（のうみそ）はストレスフリー</span><span class="zh">腦袋一片空，零壓力。</span></li>
+<li><span class="ja" lang="ja">退屈（たいくつ）で溶け出してしまう（とけだしてしまう）</span><span class="zh">無聊到像冰淇淋一樣融化了。</span></li>
+<li><span class="ja" lang="ja">普段使いの民生（みんせい）機</span><span class="zh">自己不過是台天天被用的民生機器。</span></li>
+<li><span class="ja" lang="ja">特筆（とくひつ）すべき 誇れる（ほこれる）武器を持つでもない</span><span class="zh">沒半樣拿得出手、可以誇的武器。</span></li>
+<li><span class="ja" lang="ja">あの娘はデリケート、まるでスポンジケーキ</span><span class="zh">那女孩很纖細，像海綿蛋糕一樣鬆軟。</span></li>
+<li><span class="ja" lang="ja">さぁ 君を迎えに行こう</span><span class="zh">好，走，去迎接你。</span></li>
+<li><span class="ja" lang="ja">一切の憂鬱（ゆううつ）を その声に乗せて 吐き出せ</span><span class="zh">把一切憂鬱都乘著聲音吐出來。</span></li>
+<li><span class="ja" lang="ja">心の中に 巨大なキングスネーク 住んでることに気付きもせず</span><span class="zh">心裡住著一條巨大的王蛇，自己渾然不知。</span></li>
+<li><span class="ja" lang="ja">ご謙遜（けんそん）の君に 異議（いぎ）唱えるべく</span><span class="zh">要對那個過謙的你提出異議。</span></li>
+<li><span class="ja" lang="ja">「動き出せ」「踊り出せ」「解き放て」</span><span class="zh">動起來，跳起來，解放吧。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-2">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-02.webp" alt="〈FIGHT CLUB〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-14.jpg" alt="《REFLECTION》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 2 首</span><span class="album-name">《REFLECTION》· 2015</span></p></div>
+      <h2 lang="ja">FIGHT CLUB</h2>
+      <p class="title-zh">鬥陣俱樂部</p>
+      <p class="note">2015 年專輯《REFLECTION》收錄曲。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="1VUgJOlXGFxXuReK1sdZnt" aria-expanded="false" aria-controls="preview-2">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/1VUgJOlXGFxXuReK1sdZnt" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-2" hidden></div>
+      <div class="post"><p>2015 年專輯《REFLECTION》裡的歌。寫的是 1999 年，年輕的自己看了電影《鬥陣俱樂部》，迷上布萊德彼特演的那個瘋子，找了個假想敵來打。</p>
+<p>打了半天才發現，根本沒人把他當對手：「孤独がいちばんの敵だった。」原來，最大的敵人是孤獨。</p>
+<p>後半他長大了：「真の敵見つけ、そいつと戦わなくちゃ。」找到真正的敵人，跟它打。結尾很溫柔：「俺たちはもう特別じゃない，共に今を生き抜こうか my friend。」我們都不是特別的人了，那就一起把今天活下去吧。</p>
+<p>有時候打了半天才發現，真正的敵人不是別人，是孤獨。找到它，才算開始。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">９９年 ミレニアムを間近（まぢか）にしてナチュラルハイ</span><span class="zh">1999 年，千禧年將至，人人都嗨到不行。</span></li>
+<li><span class="ja" lang="ja">ファイトクラブでブラピが熱演（ねつえん）してた イカレた野郎に憧れてた（あこがれてた）</span><span class="zh">迷上電影《鬥陣俱樂部》裡布萊德彼特演的瘋子。</span></li>
+<li><span class="ja" lang="ja">皮肉（ひにく）で染まった（そまった）色眼鏡かけて そこからすべてのものを見下し（みくだし）</span><span class="zh">戴著諷刺染過色的眼鏡，居高臨下地看一切。</span></li>
+<li><span class="ja" lang="ja">仮想敵（かそうてき）見つけ そいつと戦ってた</span><span class="zh">找了個假想敵來打。</span></li>
+<li><span class="ja" lang="ja">誰も相手になんかしてないのに</span><span class="zh">明明根本沒人把他當對手。</span></li>
+<li><span class="ja" lang="ja">「孤独（こどく）がいちばんの敵だった。」</span><span class="zh">原來，最大的敵人是孤獨。</span></li>
+<li><span class="ja" lang="ja">戻らないぜ 帰れないぜ あのバカらしい日々に</span><span class="zh">回不去了，也不想回到那些荒唐的日子。</span></li>
+<li><span class="ja" lang="ja">駐車違反（ちゅうしゃいはん）のジャガーのボンネットにジャンプして踊ってた</span><span class="zh">跳上違停的捷豹車頭，在上面跳舞。</span></li>
+<li><span class="ja" lang="ja">「若かった」で片付けたくないくらい この胸の中でキラキラ 輝いてる（かがやいてる）大事な宝物</span><span class="zh">不想只用一句「年輕不懂事」帶過，那是心裡閃閃發亮的寶物。</span></li>
+<li><span class="ja" lang="ja">「真の敵見つけ、そいつと戦わなくちゃ。」</span><span class="zh">找到真正的敵人，跟它打。</span></li>
+<li><span class="ja" lang="ja">「俺たちはもう特別じゃない，共に今を生き抜こうか my friend。」</span><span class="zh">我們都不是特別的人了，那就一起把今天活下去吧。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-3">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-03.webp" alt="〈ファスナー〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-15.jpg" alt="《IT&#x27;S A WONDERFUL WORLD》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 3 首</span><span class="album-name">《IT&#x27;S A WONDERFUL WORLD》· 2002</span></p></div>
+      <h2 lang="ja">ファスナー</h2>
+      <p class="title-zh">拉鍊</p>
+      <p class="note">2002 年專輯《IT&#x27;S A WONDERFUL WORLD》收錄曲。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="2OhmL7pajZxJl81d0WSYyB" aria-expanded="false" aria-controls="preview-3">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/2OhmL7pajZxJl81d0WSYyB" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-3" hidden></div>
+      <div class="post"><p>2002 年專輯《IT&#x27;S A WONDERFUL WORLD》裡的歌。</p>
+<p>櫻井想，如果每個人背後都像超人力霸王一樣有一條拉鍊呢？「きっと ウルトラマンのそれのように，君の背中にもファスナーが付いていて。」每個人都有我們看不見的另一面，在手搆不到的黑暗裡，對別人露出不同的臉，「そんなの知っている。」我知道的。</p>
+<p>但這首歌沒有停在看破。就算所有事情背後都有拉鍊、就算可能露出獠牙，「信じてみる値打ちはあると思えるんだ。」還是值得試著相信。</p>
+<p>最後一段最溫柔：我沒有辦法把那條拉鍊撕下來，那就把記憶燒印在心裡，「そっと胸のファスナーに閉じ込めるんだ，惜しみない敬意と愛を込めて。」輕輕收進胸口的拉鍊裡，帶著毫不保留的敬意與愛。</p>
+<p>有些話不是硬把人打開就能懂的，知道對方有看不見的那一面，還是把好的那部分好好收著。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">昨日 君が自分から下ろしたスカートのファスナー</span><span class="zh">昨天你自己拉下裙子的拉鍊。</span></li>
+<li><span class="ja" lang="ja">でもそれが君じゃないこと 今日 僕は気付いてしまった</span><span class="zh">但今天，我卻發現那不是你。</span></li>
+<li><span class="ja" lang="ja">「きっと ウルトラマンのそれのように，君の背中にもファスナーが付いていて。」</span><span class="zh">就像超人力霸王一樣，你的背後也有一條拉鍊吧。</span></li>
+<li><span class="ja" lang="ja">僕の手の届かない闇（やみ）の中で 違う顔を誰かに見せているんだろう</span><span class="zh">在我手搆不到的黑暗裡，你對別人露出不同的臉吧。</span></li>
+<li><span class="ja" lang="ja">「そんなの知っている。」</span><span class="zh">我知道的。</span></li>
+<li><span class="ja" lang="ja">帰り際（かえりぎわ） リビングで僕が上げてやるファスナー</span><span class="zh">臨走前，我在客廳幫你拉上拉鍊。</span></li>
+<li><span class="ja" lang="ja">もしも ウルトラマンのそれのように 総て（すべて）の事にはファスナーが付いていて</span><span class="zh">如果所有事情背後都像超人力霸王一樣有拉鍊。</span></li>
+<li><span class="ja" lang="ja">僕が背中見せているその隙（すき）に 牙（きば）を剥（む）くつもりでも</span><span class="zh">就算趁我轉身露出獠牙。</span></li>
+<li><span class="ja" lang="ja">「信じてみる値打ち（ねうち）はあると思えるんだ。」</span><span class="zh">還是值得試著相信。</span></li>
+<li><span class="ja" lang="ja">きっと 仮面ライダーのそれのように 僕の背中にもファスナーが付いていて</span><span class="zh">我的背後也像假面騎士一樣有條拉鍊。</span></li>
+<li><span class="ja" lang="ja">何処（どこ）か心の奥の暗い場所で 目を腫（は）らして大声で泣きじゃくってるのかも</span><span class="zh">心底深處的黑暗裡，也許正腫著眼睛放聲大哭。</span></li>
+<li><span class="ja" lang="ja">「そっと胸のファスナーに閉じ込める（とじこめる）んだ，惜しみない（おしみない）敬意（けいい）と愛を込めて。」</span><span class="zh">輕輕收進胸口的拉鍊裡，帶著毫不保留的敬意與愛。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-4">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-04.webp" alt="〈くるみ -for the film- 幸福な食卓〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-16.jpg" alt="《シフクノオト》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 4 首</span><span class="album-name">《シフクノオト》· 2004</span></p></div>
+      <h2 lang="ja">くるみ -for the film- 幸福な食卓</h2>
+      <p class="title-zh">胡桃</p>
+      <p class="note">2003 年單曲「掌／くるみ」，2006 年為電影《幸福な食卓》重錄鋼琴版。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="3kvMma1IjS9GwYzH2vFfoa" aria-expanded="false" aria-controls="preview-4">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/3kvMma1IjS9GwYzH2vFfoa" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+        <a class="listen-link" href="https://www.youtube.com/watch?v=3Um_xMmE8OA" target="_blank" rel="noopener">YouTube MV ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-4" hidden></div>
+      <div class="post"><p>「くるみ」是把「未來」倒過來寫的「來未」，既是失去的那個人，也是即將到來的明天。</p>
+<p>歌裡有一句很誠實的話：「希望の数だけ失望は増える。それでも明日に胸は震える。」希望越大，失望越深；即便如此，內心依然為明天而悸動。</p>
+<p>失去之後，生活還是得轉下去，「歯車のひとつにならなくてはなぁ」。不是把過去忘掉再往前走，是背著過去，繼續想像明天。</p>
+<p>這首歌 2003 年就發表了，2006 年為了電影《幸福な食卓》重新錄成鋼琴版。電影講的是一家人在崩壞之後，慢慢找新的樣子，跟這首歌剛好合拍。</p>
+<p>最近越來越覺得，希望不是因為一定會實現才抱著，是因為抱著它，明天才有點樣子。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">ねぇ くるみ この街の景色は君の目に どう映るの?</span><span class="zh">吶，胡桃，這座城市的景色在你眼裡是什麼樣子？</span></li>
+<li><span class="ja" lang="ja">今の僕はどう見えるの?</span><span class="zh">現在的我，在你看來又是什麼樣子？</span></li>
+<li><span class="ja" lang="ja">誰かの優しさも皮肉（ひにく）に聞こえてしまうんだ</span><span class="zh">連別人的溫柔聽起來都像諷刺。</span></li>
+<li><span class="ja" lang="ja">良かった事だけ思い出して やけに年老いた（としおいた）気持ちになる</span><span class="zh">只想起好的事，心情卻莫名地老了。</span></li>
+<li><span class="ja" lang="ja">とはいえ暮らしの中で 今 動き出そうとしている</span><span class="zh">話雖如此，生活還在繼續，現在正要重新動起來。</span></li>
+<li><span class="ja" lang="ja">「歯車（はぐるま）のひとつにならなくてはなぁ」</span><span class="zh">總得成為其中一顆齒輪啊。</span></li>
+<li><span class="ja" lang="ja">「希望の数だけ失望は増える。それでも明日（あす）に胸は震える（ふるえる）。」</span><span class="zh">希望越大，失望越深；即便如此，內心依然為明天而悸動。</span></li>
+<li><span class="ja" lang="ja">「どんな事が起こるんだろう?」 想像してみるんだよ</span><span class="zh">「會發生什麼事呢？」想像看看吧。</span></li>
+<li><span class="ja" lang="ja">あれからは一度も涙は流してないよ でも 本気で笑う事も少ない</span><span class="zh">從那之後一次眼淚也沒流過，但真心笑的時候也變少了。</span></li>
+<li><span class="ja" lang="ja">どこかで掛け違えて（かけちがえて）きて 気が付けば一つ余ったボタン</span><span class="zh">不知在哪裡扣錯了，回過神來多了一顆扣子。</span></li>
+<li><span class="ja" lang="ja">出会いの数だけ別れは増える それでも希望に胸は震える（ふるえる）</span><span class="zh">相遇越多，離別也越多；即便如此，內心依然為希望而悸動。</span></li>
+<li><span class="ja" lang="ja">引き返しちゃいけないよね 進もう 君のいない道の上へ</span><span class="zh">不能回頭了，往沒有你的那條路走下去吧。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-5">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-05.webp" alt="〈Saturday〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 5 首</span><span class="album-name">《産声》· 2026</span></p></div>
+      <h2 lang="ja">Saturday</h2>
+      <p class="title-zh">星期六</p>
+      <p class="note">2026 年 2 月 21 日發行的數位單曲，《産声》先行曲；巡演名稱即取自本曲。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="4pdlu19bQr4wZ4zSjphzlA" aria-expanded="false" aria-controls="preview-5">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/4pdlu19bQr4wZ4zSjphzlA" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+        <a class="listen-link" href="https://www.youtube.com/watch?v=wC7STC6KIMU" target="_blank" rel="noopener">YouTube MV ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-5" hidden></div>
+      <div class="post"><p>有些星期六，什麼都不做就是全部的計畫。一個人坐在亂糟糟的房間裡，時間慢慢過去，連房間的亂都沾到心裡去了——但沒關係，今天不用整理。</p>
+<p>整理推給「下一個假期」，無袖上衣還能再穿一陣子嗎？問了自己半天也沒答案。其實問的不是衣服，是捨不得承認自己好像到了不能再穿無袖的年紀。然後他笑著認了：「前世大概是隻無憂無慮的樹懶吧。」</p>
+<p>轉折在這裡：聽著風的歌，去公園散散步怎麼樣？把關緊的窗戶全部打開，不如來呼吸一下自由的空氣吧。</p>
+<p>這首歌 2026 年 2 月 21 日星期六發行，是新專輯《産声》的先行曲，巡演的名字「Saturday in the park」就是從它來的，編曲還向 1972 年 Chicago 的〈Saturday in the Park〉致敬。</p>
+<p>跟第 1 首〈キングスネークの憂鬱〉剛好一對：那首說「動起來」，這首說什麼都不做也沒關係。</p>
+<p>忙了一整週，有時候最需要的不是再努力一點，是把窗戶打開，讓風進來，再出去走一走。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">土曜の午後は ひとり部屋に座り やることもなく ただ周りを眺めた（ながめた）</span><span class="zh">星期六下午，一個人坐在房間裡，沒事做，就這麼望著四周。</span></li>
+<li><span class="ja" lang="ja">「散らかってる（ちらかってる）荷物が心まで汚して」</span><span class="zh">連房間的亂都沾到心裡去了。</span></li>
+<li><span class="ja" lang="ja">次の休みに要らないもの集めて 大きな空のダンボールにまとめて</span><span class="zh">下個假期再把不要的東西收進大紙箱。</span></li>
+<li><span class="ja" lang="ja">ノースリーブのシャツは もう少し着れるか? いや、この先着ないか?</span><span class="zh">無袖上衣還能再穿一陣子嗎？不，以後還會穿嗎？</span></li>
+<li><span class="ja" lang="ja">僕ならずっと前から こんな調子なんだよ 特に変わり映え（かわりばえ）ないんだ</span><span class="zh">我啊，從很久以前就是這個樣子，沒什麼變化。</span></li>
+<li><span class="ja" lang="ja">「前世（ぜんせ）はきっと呑気（のんき）なナマケモノじゃないかな？」</span><span class="zh">前世大概是隻無憂無慮的樹懶吧。</span></li>
+<li><span class="ja" lang="ja">「風の歌 聴きながら（ききながら），公園を散歩なんかどう？」</span><span class="zh">聽著風的歌，去公園散散步怎麼樣？</span></li>
+<li><span class="ja" lang="ja">こんな日は ひとりでも きっと楽しいんじゃないかな</span><span class="zh">這種日子，一個人大概也會很快樂吧。</span></li>
+<li><span class="ja" lang="ja">締め切ってた（しめきってた）窓を 全部開け放って</span><span class="zh">把關緊的窗戶全部打開吧。</span></li>
+<li><span class="ja" lang="ja">「自由の匂いでも嗅ごう（かごう）か」</span><span class="zh">不如來呼吸一下自由的空氣吧。</span></li>
+<li><span class="ja" lang="ja">毎日に疲れたら気分を変えてみんだよ</span><span class="zh">被每天的生活累壞了，就換個心情吧。</span></li>
+<li><span class="ja" lang="ja">僕らの世界はこんなにも複雑で 簡単だ</span><span class="zh">我們的世界就是這麼複雜，又這麼簡單。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-6">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-06.webp" alt="〈youthful days〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-15.jpg" alt="《IT&#x27;S A WONDERFUL WORLD》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 6 首</span><span class="album-name">《IT&#x27;S A WONDERFUL WORLD》· 2002</span></p></div>
+      <h2 lang="ja">youthful days</h2>
+      <p class="title-zh">青春歲月</p>
+      <p class="note">2001 年 11 月 7 日第 21 張單曲，日劇《アンティーク～西洋骨董洋菓子店～》主題曲。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="5sjzkxkRVvGtanVjZ86eZu" aria-expanded="false" aria-controls="preview-6">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/5sjzkxkRVvGtanVjZ86eZu" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+        <a class="listen-link" href="https://www.youtube.com/watch?v=l0n0hRasLw0" target="_blank" rel="noopener">YouTube MV ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-6" hidden></div>
+      <div class="post"><p>驟雨過後的午後，兩個人騎著腳踏車衝進映著天空的水窪，笑得很大聲。仙人掌開了紅花，隔天卻謝了。被日常壓抑著的、赤裸的自己，在那一刻跑了出來。</p>
+<p>「有些夏天回不去了，但那天衝進水窪的笑聲，現在想起來還是熱的。」</p>
+<p>雨剛停的午後，水窪映著天空，兩個人騎著單車就這樣衝進去，水花濺起來，她壞笑著瞇起眼，他放聲大笑。明明可以繞過去，他們偏偏選了會弄濕的那條路。</p>
+<p>然後是仙人掌的花。聽說開花了，她立刻叫他快點來——這花只開一晚，明天就謝了。兩個人為了一朵花乾杯了一整晚。隔天早上花已經謝了，他卻看呆了——她伸手輕輕碰著謝掉的花瓣，我覺得，那個樣子很性感。</p>
+<p>仙人掌有花也有刺。在她身邊可以伸手靠近，走到大街上卻得提防被刺到。這首歌唱的就是這個對比：日常把真實的自己壓住了，只有抱著她的時候，那個不用想太多、身體先反應過來的自己才回來。「I got back youthful days」，青春不是回到幾歲，是那個自己回來了。</p>
+<p>結尾最喜歡的一處：他先唱「ずっと二人でいられたらいい」，最後再唱一次，換成「いつも二人でいられたらいい」。「一直」是望向很遠的未來，「總是」是每一天——下雨的日子、放晴的午後、花謝掉的隔天早上，都在一起就好。</p>
+<p>這首歌是 2001 年 11 月 7 日發行的第 21 張單曲，日劇《アンティーク～西洋骨董洋菓子店～》主題曲，後來收進 2002 年專輯《IT&#x27;S A WONDERFUL WORLD》。歌詞靈感來自小說《GO》，仙人掌那段則是櫻井的真事：親戚家的仙人掌開花，隔天去看已經謝了。</p>
+<p>青春不是回到幾歲，是還有人讓你不用想太多，先笑出來、先衝過去。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">にわか雨（にわかあめ）が通り過ぎてった午後に 水溜まり（みずたまり）は空を映し出している（うつしだしている）</span><span class="zh">驟雨過後的午後，水窪映著天空。</span></li>
+<li><span class="ja" lang="ja">二つの車輪（しゃりん）で 僕らそれに飛び込んだ</span><span class="zh">兩個人騎著單車就這樣衝進去。</span></li>
+<li><span class="ja" lang="ja">君は笑う 悪戯（いたずら）に ニヤニヤと 僕も笑う 声を上げ ゲラゲラと</span><span class="zh">你壞笑著瞇起眼，我也放聲大笑。</span></li>
+<li><span class="ja" lang="ja">歪んだ（ゆがんだ）景色に取り囲まれても 君を抱いたら 不安は姿を消すんだ</span><span class="zh">就算被扭曲的景色包圍，抱住你，不安就消失了。</span></li>
+<li><span class="ja" lang="ja">胸の鐘（かね）の音を鳴らしてよ 壊れるほどの抱擁（ほうよう）とキスで あらわに心をさらしてよ</span><span class="zh">敲響胸口的鐘吧，用快要碎掉的擁抱和吻，赤裸裸地攤開心。</span></li>
+<li><span class="ja" lang="ja">&quot;サボテンが赤い花を付けたよ&quot;と言って &quot;急いでおいで&quot; って僕に催促（さいそく）をする</span><span class="zh">「仙人掌開了紅花喔」她催我快點來。</span></li>
+<li><span class="ja" lang="ja">だけど朝になって 花はしおれてしまって 君の指 花びらを撫でてた（なでてた）ろう</span><span class="zh">但到了早上花已經謝了，你的手指輕撫著花瓣。</span></li>
+<li><span class="ja" lang="ja">僕は思う その仕草（しぐさ） セクシーだと</span><span class="zh">我覺得，那個樣子很性感。</span></li>
+<li><span class="ja" lang="ja">表通り（おもてどおり）には花もないくせに トゲが多いから 油断（ゆだん）していると刺さるや</span><span class="zh">大街上明明沒有花，刺卻很多，一不留神就會被扎到。</span></li>
+<li><span class="ja" lang="ja">生臭くて（なまぐさくて）柔らかい温もり（ぬくもり）を抱きしめる（だきしめる）時</span><span class="zh">抱緊那帶著生味、柔軟的溫暖時。</span></li>
+<li><span class="ja" lang="ja">「I got back youthful days」</span><span class="zh">青春不是回到幾歲，是那個自己回來了。</span></li>
+<li><span class="ja" lang="ja">日常が押し殺してきた 剥き出し（むきだし）の自分を感じる</span><span class="zh">感受到被日常壓住的、赤裸的自己。</span></li>
+<li><span class="ja" lang="ja">「ずっと二人でいられたらいい」→「いつも二人でいられたらいい」</span><span class="zh">「一直」是望向很遠的未來，「總是」是每一天——下雨的日子、放晴的午後、花謝掉的隔天早上，都在一起就好。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-7">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-07.webp" alt="〈ウスバカゲロウ〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 7 首</span><span class="album-name">《産声》· 2026</span></p></div>
+      <h2 lang="ja">ウスバカゲロウ</h2>
+      <p class="title-zh">薄翅蜉蝣</p>
+      <p class="note">2026 年專輯《産声》收錄曲。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="2xijdm1ovUrHbvUc6oB2e6" aria-expanded="false" aria-controls="preview-7">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/2xijdm1ovUrHbvUc6oB2e6" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-7" hidden></div>
+      <div class="post"><p>這首歌是新專輯《産声》裡的歌。ウスバカゲロウ，漢字寫作「薄翅蜉蝣」，幼蟲就是小時候在沙地看過的蟻地獄（アリジゴク），在沙裡躲兩三年，變成蟲後卻只有幾週的命，夜裡循著光飛，翅膀薄得透明。</p>
+<p>開頭是很小的一件事：把珍惜的太陽眼鏡弄丟了，找不回來。「君といた夏の記憶がまた少し萎んだ」——跟她一起的夏天，記憶跟著萎了一點。太陽眼鏡本來是擋住太強的光的，弄丟了，光就直接照進來，連回憶的輪廓都保不住。</p>
+<p>到了副歌，深夜裡後悔越脹越大，疊上她的殘影。「枝につかまるウスバカゲロウ，僕は今それのよう」——他就像一隻停在枝頭的薄翅蜉蝣，動不了，飛不起來。第二段也一樣，薔薇色的日子，被一個小小的錯位弄碎了。</p>
+<p>但結尾沒有停在原地。夕暮時分，他把那段丟掉的、沒有聲音的旋律撿回來，「透明の羽開いて」，張開透明的翅膀，搖搖晃晃也要飛起來。命很短、翅膀很薄，可是還是想飛。</p>
+<p>這首歌是 2026 年 3 月 25 日發行的第 22 張專輯《産声》收錄曲，跟第 1 首〈キングスネークの憂鬱〉同一張專輯。一個說心裡有條蛇，一個說自己像隻薄翅的蟲，都是看起來沒什麼，卻還想動起來的歌。</p>
+<p>有些日子就是這樣，飛不快也飛不穩，但翅膀還在，搖搖晃晃飛起來就好。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">大事にしてたサングラスを 失くして 見つかんなくて</span><span class="zh">把珍惜的太陽眼鏡弄丟了，找不回來。</span></li>
+<li><span class="ja" lang="ja">「君といた夏の記憶がまた少し萎んだ（しぼんだ）」</span><span class="zh">跟她一起的夏天，記憶跟著萎了一點。</span></li>
+<li><span class="ja" lang="ja">大抵（たいてい）こんな風に 身近（みぢか）にあったタカラモノをどっかに放っぽって</span><span class="zh">總是這樣，把身邊的寶貝隨手丟到哪裡去了。</span></li>
+<li><span class="ja" lang="ja">遥か（はるか）遠くで光る 煌めき（きらめき）に見惚れ（みとれ） 追っかけて 失って</span><span class="zh">看著遠方閃爍的光芒出神，追上去，又弄丟了。</span></li>
+<li><span class="ja" lang="ja">真夜中（まよなか）に膨らんだ（ふくらんだ）幾つもの後悔を 君の残像（ざんぞう）に重ね悶えながら（もだえながら） 寂しさに包まってる</span><span class="zh">深夜裡後悔一個個脹大，疊上她的殘影，在寂寞裡疼著。</span></li>
+<li><span class="ja" lang="ja">やがて来る朝焼け（あさやけ）にまた叩き起こされて（たたきおこされて）</span><span class="zh">又被即將到來的朝霞敲醒。</span></li>
+<li><span class="ja" lang="ja">「枝につかまるウスバカゲロウ，僕は今それのよう」</span><span class="zh">他就像一隻停在枝頭的薄翅蜉蝣，動不了，飛不起來。</span></li>
+<li><span class="ja" lang="ja">透明の羽たたんでる</span><span class="zh">透明的翅膀收了起來。</span></li>
+<li><span class="ja" lang="ja">薔薇色（ばらいろ）だった日々はあまりにも簡単に ほんの小さなボタンの掛け違い（かけちがい）から 粉々（こなごな）に壊れた</span><span class="zh">玫瑰色的日子太輕易地，只因為一顆小小的扣子扣錯，就碎得粉碎。</span></li>
+<li><span class="ja" lang="ja">夕暮れ（ゆうぐれ）に投げ捨てた（なげすてた）音のないメロディを 君の残像（ざんぞう）に重ね合わせながら 愛しさ（いとしさ）を味わってる（あじわってる）</span><span class="zh">把黃昏時丟掉的、沒有聲音的旋律疊上她的殘影，細細品味那份愛。</span></li>
+<li><span class="ja" lang="ja">今はまだ 光に満ちた（みちた）場所に辿り着けない（たどりつけない）としても 今日をゆらゆらとよろけながら 懸命（けんめい）に飛び立ちたい</span><span class="zh">就算現在還到不了充滿光的地方，今天也要搖搖晃晃、拚命飛起來。</span></li>
+<li><span class="ja" lang="ja">「透明の羽開いて」</span><span class="zh">張開透明的翅膀。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-8">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-08.webp" alt="〈Glastonbury〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 8 首</span><span class="album-name">《産声》· 2026</span></p></div>
+      <h2 lang="ja">Glastonbury</h2>
+      <p class="title-zh">格拉斯頓伯里</p>
+      <p class="note">2026 年專輯《産声》收錄曲（第 5 首）；歌中看的是 Coldplay 2002 年 Glastonbury 唱〈Yellow〉的演出。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="7yh1G9H9EWYqogD9LYZLWx" aria-expanded="false" aria-controls="preview-8">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/7yh1G9H9EWYqogD9LYZLWx" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-8" hidden></div>
+      <div class="post"><p>開頭是 2002 年的 Glastonbury 音樂節，主角在 YouTube 上看 Coldplay 的演出，Chris Martin 狀態絕佳，鼻腔共鳴的歌聲閃閃發亮，全場擠得滿滿的，觀眾跟著大聲合唱。那個旋律有種放諸四海皆準的力量，台上的人帶著恰到好處的巨星氣場，又有點可愛。看著看著，他只說了一句：「あぁ なんか悔しいよ。」唉，有點不甘心。</p>
+<p>不甘心的是這個：「この世界中の何処かに，手を伸ばしても届かない場所があって。」世界上總有一個地方，手再怎麼伸也搆不到。「嗚呼 もっと眩い光を放ちたい。」啊，好想發出更耀眼的光。</p>
+<p>可是回到現實，該做的事堆成山，卻提不起勁，癱在沙發上往嘴裡丟洋芋片。東西南北，從哪個角度看起來才好看呢？想來想去，腦子裡轉的還是別人的眼光。「あぁ もうこんな自分に決別してぇよ。」唉，真想跟這樣的自己一刀兩斷。</p>
+<p>後半段他沒有硬喊口號，只是說：靠著月光，像走在荒野一樣，駝著背，一步、兩步、三步，輕輕撫著地面往前走就好。連自己的心裡，都有一個自己也不知道的地方。</p>
+<p>結尾是整首歌的轉身：「だからこの魂が曇らぬうちに，もっと眩い光を放ちたい。飛び出そう 飛び出そう，自分の外側に。」在靈魂還沒蒙上灰之前，想發出更亮的光，跳出去，跳到自己的外面去。</p>
+<p>這首歌是 2026 年 3 月 25 日發行的第 22 張專輯《産声》收錄曲，專輯裡的第 5 首。主角看的，正是 Coldplay 2002 年在 Glastonbury 唱〈Yellow〉的那場演出。</p>
+<p>羨慕別人的光，不一定是覺得自己不夠好，有時候只是還沒找到跳出去的那一步。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">2002年のグラストンベリー YouTubeでチラ見</span><span class="zh">2002 年的格拉斯頓伯里，在 YouTube 上偷看了一眼。</span></li>
+<li><span class="ja" lang="ja">クリスは絶好調（ぜっこうちょう） 鼻腔（びくう）で響く声がキラリ</span><span class="zh">克里斯狀態絕佳，鼻腔共鳴的歌聲閃閃發亮。</span></li>
+<li><span class="ja" lang="ja">そのメロディは普遍性（ふへんせい）を持って 観衆（かんしゅう）も皆んな大声で歌う</span><span class="zh">那旋律放諸四海皆準，觀眾全都跟著大聲唱。</span></li>
+<li><span class="ja" lang="ja">カリスマっぽさ程よく漂わして（ただよわして） どこか可愛くて</span><span class="zh">恰到好處的巨星氣場，又有點可愛。</span></li>
+<li><span class="ja" lang="ja">「あぁ なんか悔しいよ。」</span><span class="zh">唉，有點不甘心。</span></li>
+<li><span class="ja" lang="ja">「この世界中の何処（どこ）かに，手を伸ばしても届かない場所があって 思い切り 思い知る。」</span><span class="zh">世界上總有一個地方，手再怎麼伸也搆不到——這一點，我算是徹底明白了。</span></li>
+<li><span class="ja" lang="ja">「嗚呼（ああ） もっと眩い（まぶしい）光を放ちたい（はなちたい）。」</span><span class="zh">啊，好想發出更耀眼的光。</span></li>
+<li><span class="ja" lang="ja">すべきことは山ほどあって でもやる気が出なくて ソファで口に放る（ほうる）ポテチ</span><span class="zh">該做的事堆成山，卻提不起勁，癱在沙發上往嘴裡丟洋芋片。</span></li>
+<li><span class="ja" lang="ja">東西南北 どの角度から見れば良い感じに映る（うつる）のかな?と 考えることは 結局（けっきょく）決まって誰かの視線で</span><span class="zh">東西南北，不管從哪個角度看，都想看起來好看一點——想來想去，腦子裡轉的還是別人的眼光。</span></li>
+<li><span class="ja" lang="ja">「あぁ もうこんな自分に決別（けつべつ）してぇよ。」</span><span class="zh">唉，真想跟這樣的自己一刀兩斷。</span></li>
+<li><span class="ja" lang="ja">月明かり（つきあかり）を頼りに 荒野（こうや）を歩くような日々 背中を丸めながら 一歩ニ歩三歩と地面を撫でる（なでる）ように 歩くのみさ</span><span class="zh">靠著月光，像走在荒野一樣，駝著背，一步、兩步、三步，輕輕撫著地面往前走就好。</span></li>
+<li><span class="ja" lang="ja">僕の心の何処（どこ）かに 僕だって知りっこない場所があって 思い切り 思い知る</span><span class="zh">連自己的心裡，都有一個自己也不知道的地方——這一點，我算是徹底明白了。</span></li>
+<li><span class="ja" lang="ja">「だからこの魂（たましい）が曇らぬ（くもらぬ）うちに，もっと眩い（まぶしい）光を放ちたい（はなちたい）。飛び出そう 飛び出そう，自分の外側に。」</span><span class="zh">在靈魂還沒蒙上灰之前，想發出更亮的光，跳出去，跳到自己的外面去。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-9">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-09.webp" alt="〈ロードムービー〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-17.jpg" alt="《Q》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 9 首</span><span class="album-name">《Q》· 2000</span></p></div>
+      <h2 lang="ja">ロードムービー</h2>
+      <p class="title-zh">公路電影</p>
+      <p class="note">2000 年 9 月 27 日發行的第 9 張專輯《Q》收錄曲（第 9 首）。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="4umf6g7asYtICStJAbaTn6" aria-expanded="false" aria-controls="preview-9">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/4umf6g7asYtICStJAbaTn6" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-9" hidden></div>
+      <div class="post"><p>開頭是一台機車，載著還睡眼惺忪的她，沿著歪歪扭扭的路往月光指的地方去。「嘆きもぼやきもため息も 風に飛んでいくよ」——抱怨、牢騷、嘆氣，全都丟給風。然後一邊唱著幸福的歌，一邊滑進 500R 的緩彎。</p>
+<p>這台機車沒有收音機，也不能倒車，只能一直往前。問題還跟在身後，但他說，先把身子交給時間的流動吧。這條路上的某個地方，一定有條終點線，「そんなビジョンを道連れにして」，帶著那個想像一起走。</p>
+<p>中段是一連串像電影畫面一樣的回憶：她邊哭邊做的夢是什麼意思？烏鴉飛過的天空裡一道黑白的彩虹，誰都不笑的動物園；汗黏黏的季節裡她忽然露出來的熱情；家庭餐廳後面，野狗看著的那個吻；裙擺被打濕了還在鬧的海邊小屋。這些場景，都是這趟路的同行者。</p>
+<p>結尾很喜歡的一句：「街灯が2秒後の未来を照らし」——路燈只照亮兩秒後的未來。</p>
+<p>這首歌是 2000 年 9 月 27 日發行的第 9 張專輯《Q》收錄曲，專輯裡的第 9 首。沒有目的地也沒關係，路燈照到哪裡，就走到哪裡。</p>
+<p>人生有時候就是這樣，不知道終點在哪裡也沒關係，背後有人抱著你，路燈照亮兩秒後的未來，那就再往前一點點。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">いびつなうねりを上げながら オートバイが走る</span><span class="zh">騎著機車沿著歪歪扭扭的路往前跑。</span></li>
+<li><span class="ja" lang="ja">寝ぼけた（ねぼけた）君を乗せて ほんの少しだけ急いで 月明かり（つきあかり）が誘う場所へ</span><span class="zh">載著睡眼惺忪的她，稍微趕一點路，往月光指的地方去。</span></li>
+<li><span class="ja" lang="ja">「嘆き（なげき）もぼやきもため息（ためいき）も 風に飛んでいくよ」</span><span class="zh">抱怨、牢騷、嘆氣，全都丟給風。</span></li>
+<li><span class="ja" lang="ja">そして幸福なあの歌を 高らかに（たからかに）歌いながら 500Rのゆるいカーブへ</span><span class="zh">然後一邊高聲唱著幸福的歌，一邊滑進 500R 的緩彎。</span></li>
+<li><span class="ja" lang="ja">今も僕らに付きまとう（つきまとう）幾つかの問題 時の流れに少し身を委ねて（ゆだねて）みよう</span><span class="zh">還跟在身後的幾個問題，先把身子交給時間的流動吧。</span></li>
+<li><span class="ja" lang="ja">この路（みち）の上の何処（どこ）かにあるはずのゴールライン</span><span class="zh">這條路上的某個地方，一定有條終點線。</span></li>
+<li><span class="ja" lang="ja">「そんなビジョンを道連れ（みちづれ）にして」</span><span class="zh">帶著那個想像一起走。</span></li>
+<li><span class="ja" lang="ja">カーラジオも無く そしてバックもしない オートバイが走る</span><span class="zh">沒有車上收音機，也不會倒退，機車只管往前跑。</span></li>
+<li><span class="ja" lang="ja">ただ君の温もり（ぬくもり）を その優しい体温を この背中に抱きしめながら（だきしめながら）</span><span class="zh">只是把你的溫暖、你溫柔的體溫，緊緊抱在背上。</span></li>
+<li><span class="ja" lang="ja">泣きながら君が見てた夢は 何を暗示（あんじ）してるの?</span><span class="zh">你邊哭邊做的夢，到底在暗示什麼？</span></li>
+<li><span class="ja" lang="ja">カラスが飛び交う（とびかう）空に モノクロの輝く（かがやく）虹 誰も笑っていやしない動物園</span><span class="zh">烏鴉飛過的天空裡一道黑白的彩虹，誰都不笑的動物園。</span></li>
+<li><span class="ja" lang="ja">「街灯（がいとう）が2秒後の未来を照らし」</span><span class="zh">路燈只照亮兩秒後的未來。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-10">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-10.webp" alt="〈平熱〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 10 首</span><span class="album-name">《産声》· 2026</span></p></div>
+      <h2 lang="ja">平熱</h2>
+      <p class="title-zh">平常體溫</p>
+      <p class="note">2026 年專輯《産声》收錄曲（第 7 首）。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="5Df3SejzZrNvrIS3wnPWfD" aria-expanded="false" aria-controls="preview-10">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/5Df3SejzZrNvrIS3wnPWfD" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-10" hidden></div>
+      <div class="post"><p>開頭是一句問話：「ねぇ どうしたら届くだろうね その心の核心に」——要怎麼做，才能碰到你心裡最核心的那個地方？他想撈的不是天上的月亮，是池子裡映著的細細三日月，看得見，手一伸進去就散了。</p>
+<p>車子裡只有沈默，沈默引來一聲口哨，淡淡的孤獨纏了上來。她明明就坐在助手席，「助手席に君はいるのに」，下一句卻是「違う宇宙にいるんだね」。同一個人，又在身邊，又遠得像另一個宇宙。</p>
+<p>中段是兩段一模一樣的對話，回答卻不一樣。她說「自由でいよう」，第一次他回「そりゃそうだよ」，還自嘲這是不毛的對話；第二次他回「でも好きだよ」。但馬上又收回去，變成假設：「そんな微妙な駆け引きをしたとして，君は返事をしないだろう」。就算玩了這麼微妙的推拉，你大概也不會回應吧。</p>
+<p>最安靜的一句就是歌名那句：「互いの情熱は平熱以上でも それ以下でもない」。不燙也不冷，剛好是平常的溫度。四隻腳一起跑過的回憶、四隻手臂碰過的身體都還在，可是溫度就停在這裡，不升也不降。</p>
+<p>這首歌是 2026 年 3 月 25 日發行的第 22 張專輯《産声》收錄曲，專輯裡的第 7 首。</p>
+<p>離得最近的人，有時候反而是最遠的；溫度不高不低，反而最難說出口。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">「ねぇ どうしたら届くだろうね その心の核心（かくしん）に」</span><span class="zh">要怎麼做，才能碰到你心裡最核心的那個地方？</span></li>
+<li><span class="ja" lang="ja">池に映る細い三日月（みかづき）を 手で掬い取ろう（すくいとろう）としてるみたいだ</span><span class="zh">像想用手撈起池子裡映著的細細三日月。</span></li>
+<li><span class="ja" lang="ja">沈黙（ちんもく）が誘う口笛（くちぶえ）に 淡い（あわい）孤独（こどく）が絡みつく（からみつく）</span><span class="zh">沈默引來一聲口哨，淡淡的孤獨纏了上來。</span></li>
+<li><span class="ja" lang="ja">「助手席（じょしゅせき）に君はいるのに」</span><span class="zh">她明明就坐在助手席。</span></li>
+<li><span class="ja" lang="ja">「違う宇宙にいるんだね」</span><span class="zh">同一個人，又在身邊，又遠得像另一個宇宙。</span></li>
+<li><span class="ja" lang="ja">四つの脚（あし）で駆けた（かけた）想い出が 消えぬよう祈るだけ</span><span class="zh">四隻腳一起跑過的回憶，只祈求它不要消失。</span></li>
+<li><span class="ja" lang="ja">「自由でいよう」って君が言う 「そりゃそうだよ」と僕が言う</span><span class="zh">她說「自由一點吧」，他回「那當然了」。</span></li>
+<li><span class="ja" lang="ja">こんな不毛（ふもう）なやり取りの先に 何も求めはしないけど</span><span class="zh">在這樣不毛的對話之後，雖然什麼也不求。</span></li>
+<li><span class="ja" lang="ja">四つの腕で触れ合った（ふれあった）身体（からだ）は 今もそのまま</span><span class="zh">四隻手臂碰過的身體，現在還是原來的樣子。</span></li>
+<li><span class="ja" lang="ja">「互い（たがい）の情熱は平熱（へいねつ）以上でも それ以下でもない」</span><span class="zh">不燙也不冷，剛好是平常的溫度。</span></li>
+<li><span class="ja" lang="ja">「でも好きだよ」</span><span class="zh">但我喜歡你。</span></li>
+<li><span class="ja" lang="ja">「そんな微妙（びみょう）な駆け引き（かけひき）をしたとして，君は返事をしないだろう」</span><span class="zh">就算玩了這麼微妙的推拉，你大概也不會回應吧。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-11">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-11.webp" alt="〈禁断の実〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 11 首</span><span class="album-name">《産声》· 2026</span></p></div>
+      <h2 lang="ja">禁断の実</h2>
+      <p class="title-zh">禁忌的果實</p>
+      <p class="note">2026 年專輯《産声》收錄曲（第 6 首）。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="0u228JF8FaE7FoF4qwkOjI" aria-expanded="false" aria-controls="preview-11">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/0u228JF8FaE7FoF4qwkOjI" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-11" hidden></div>
+      <div class="post"><p>開頭就是一句追問：「禁断の実 誰が食べたのさ？ その代償に何を課せられた？」——禁果是誰吃的？又為此付出了什麼代價？接著一句「知恵をつけた分だけ汚れてしまう僕ら」，知道得越多，我們就弄髒自己越多。</p>
+<p>欲望被寫成一枚火箭：「欲望という名のロケットに乗って『いつか火星まで行ける』と 何処かの誰かが言う」。有人說總有一天能上火星，可他馬上問：「その際、どのくらい支払えれば その権利を得られる？」要付多少錢，才買得到那個資格？</p>
+<p>另一邊又有人說：「この地球が待つ未来は明るくない」——地球等著的未來並不明亮。「もしホントなら 何をすればいい？」如果這是真的，那我們該怎麼辦？</p>
+<p>中段回到伊甸園：「甘い誘惑に唆されて 楽園から追い出されたのさ 葉っぱ一枚のアダムとイヴ」。只穿一片葉子的亞當與夏娃，被甜美的誘惑哄著，從樂園裡被趕了出來。「その滑稽さを 僕ら引き継いで生きてる」——那份滑稽，我們一直繼承著活到現在。</p>
+<p>最後他沒有給答案，只說：「もしホントでも、僕はここにいる、もしホントでも、君とここにいる」。就算這是真的，我還是在這裡；就算這是真的，我和你一起在這裡。</p>
+<p>這首歌是 2026 年 3 月 25 日發行的第 22 張專輯《産声》收錄曲，專輯裡的第 6 首。放在歌單第 11 首，剛好接在〈平熱〉之後：上一首是兩個人之間不升不降的溫度，這一首把鏡頭拉遠，問的是整個人類要往哪裡去。</p>
+<p>知道得越多不一定越自由，但至少還能選擇留在誰的身邊。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">禁断（きんだん）の実 誰が食べたのさ？</span><span class="zh">禁果是誰吃的？</span></li>
+<li><span class="ja" lang="ja">その代償（だいしょう）に何を課せられた（かせられた）？</span><span class="zh">又為此付出了什麼代價？</span></li>
+<li><span class="ja" lang="ja">知恵をつけた分だけ汚れてしまう僕ら</span><span class="zh">知道得越多，我們就弄髒自己越多。</span></li>
+<li><span class="ja" lang="ja">欲望（よくぼう）という名のロケットに乗って</span><span class="zh">乘上那枚名叫欲望的火箭。</span></li>
+<li><span class="ja" lang="ja">「いつか火星まで行ける」と 何処（どこ）かの誰かが言う</span><span class="zh">有人說，總有一天能上火星。</span></li>
+<li><span class="ja" lang="ja">その際（さい）、どのくらい支払えれば その権利を得られる？</span><span class="zh">要付多少錢，才買得到那個資格？</span></li>
+<li><span class="ja" lang="ja">「この地球が待つ未来は明るくない」とも言う</span><span class="zh">也有人說，地球等著的未來並不明亮。</span></li>
+<li><span class="ja" lang="ja">もしホントなら 何をすればいい？</span><span class="zh">如果這是真的，那我們該怎麼辦？</span></li>
+<li><span class="ja" lang="ja">甘い誘惑（ゆうわく）に唆されて（そそのかされて） 楽園（らくえん）から追い出されたのさ</span><span class="zh">被甜美的誘惑哄著，從樂園裡被趕了出來。</span></li>
+<li><span class="ja" lang="ja">葉っぱ一枚のアダムとイヴ</span><span class="zh">只穿一片葉子的亞當與夏娃。</span></li>
+<li><span class="ja" lang="ja">その滑稽（こっけい）さを 僕ら引き継いで（ひきついで）生きてる</span><span class="zh">那份滑稽，我們一直繼承著活到現在。</span></li>
+<li><span class="ja" lang="ja">もしホントでも、僕はここにいる、もしホントでも、君とここにいる</span><span class="zh">就算這是真的，我還是在這裡；就算這是真的，我和你一起在這裡。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+  <article class="song" id="song-12">
+    <div class="song-media">
+      <img class="post-img" src="assets/img-12.webp" alt="〈進化論〉解說插圖" loading="lazy">
+    </div>
+    <div class="song-body">
+      <div class="album-line"><img class="album-thumb" src="assets/img-14.jpg" alt="《REFLECTION》專輯封面" width="64" height="64" loading="lazy"><p class="song-meta"><span class="song-num">第 12 首</span><span class="album-name">《REFLECTION》· 2015</span></p></div>
+      <h2 lang="ja">進化論</h2>
+      <p class="title-zh">進化論</p>
+      <p class="note">2015 年專輯《REFLECTION》收錄曲（第 17 首）。</p>
+      <div class="listen">
+        <button type="button" class="preview-btn" data-track="7ElWRKd58fZXkQBfIO39hn" aria-expanded="false" aria-controls="preview-12">▶ 頁面試聽 30 秒</button>
+        <a class="listen-link" href="https://open.spotify.com/track/7ElWRKd58fZXkQBfIO39hn" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a>
+        <a class="listen-link" href="https://www.youtube.com/watch?v=4fs7QoPnRNE" target="_blank" rel="noopener">YouTube 現場版 ↗</a>
+      </div>
+      <div class="preview-embed" id="preview-12" hidden></div>
+      <div class="post"><p>開頭就是一句很大的追問：「この世界に生まれ持って携えた 使命がもしあるとしたら それはどんなものだろう？」——如果我生來就帶著某種使命，那會是什麼呢？</p>
+<p>接著鏡頭拉開，世界是一台巨大的機器：「大小の様々な歯車が複雑に絡み合い 今日も廻ってる あぁ この世界 愛しき世界 君と廻してる」——大大小小的齒輪複雜地咬合在一起，今天也在轉動啊，這個世界，可愛的世界，是和你一起轉動的。</p>
+<p>然後他舉了進化的例子：「進化論では首の長い動物は 生存競争の為にそのフォルムを変えてきたと言う」——進化論說，脖子長的動物是為了在生存競爭中活下去，才慢慢改變了自己的形狀。長頸鹿的脖子不是一天長成的，是很多代累積的願望。</p>
+<p>所以他才唱：「『強く望む』ことが世代を越えて いつしか形になるなら この命も無駄じゃない」——如果「強烈地盼望」能夠跨越世代，不知不覺變成形狀，那這條命就不是白活的。</p>
+<p>夢也是這樣交出去的：「空を飛び 海を渡り 僕らの夢はまだ膨らむ 誰も傷つけない 優しい夢を 素敵な夢を 君に引き継げるかな？」——飛上天空、越過大海，我們的夢還在膨脹，不傷害任何人的溫柔的夢、美好的夢，能交給你嗎？</p>
+<p>中段還有一句很像櫻井的話：「変わらないことがあるとすれば 皆 変わってくってことじゃないかな？」——如果有什麼是不變的，大概就是大家都在變吧。還有「描かずに消した 読まずに伏せた 夢をもう一度広げよう」——把沒畫完就擦掉、沒讀完就合上的夢，再展開一次。</p>
+<p>結尾回到最安靜的地方：「空を飛び 月を歩き それでも自然に脅かされる すべて受け入れて 見果てぬ夢を 素敵な夢を 君と見ていたい」「今日も廻ってる あぁ この世界 愛しき世界 君と明日も廻していこう」——飛上天空、走在月亮上，即使還是會被大自然威脅，也全部接受，想和你一起看那個看不到盡頭的夢；今天也在轉動啊，這個世界，可愛的世界，明天也和你一起轉下去吧。</p>
+<p>這首歌是 2015 年 6 月 4 日發行的第 18 張專輯《REFLECTION》收錄曲，專輯裡的第 17 首；2015 年 3 月 30 日起是日本電視台《NEWS ZERO》的主題曲。櫻井稱它為「大人の子守唄」——大人的搖籃曲。放在歌單第 12 首，剛好接在〈禁断の実〉之後：上一首問人類能不能上火星、未來會不會變好，這一首把時間拉得更長，問人的強烈願望能不能像進化一樣，跨越世代，慢慢變成形狀。</p>
+<p>有些夢這一代看不到也沒關係，只要還有人願意接著想、接著做，它就還在轉動。</p>
+<p>12/26 台北見。</p></div>
+      <h3>關鍵歌詞</h3>
+      <ul class="key-lines"><li><span class="ja" lang="ja">この世界に生まれ持って携えた（たずさえた） 使命（しめい）がもしあるとしたら それはどんなものだろう？</span><span class="zh">如果我生來就帶著某種使命，那會是什麼呢？</span></li>
+<li><span class="ja" lang="ja">大小の様々（さまざま）な歯車（はぐるま）が複雑に絡み合い（からみあい） 今日も廻ってる（まわってる）</span><span class="zh">大大小小的齒輪複雜地咬合在一起，今天也在轉動。</span></li>
+<li><span class="ja" lang="ja">あぁ この世界 愛しき（いとしき）世界 君と廻してる（まわしてる）</span><span class="zh">啊，這個世界，可愛的世界，是和你一起轉動的。</span></li>
+<li><span class="ja" lang="ja">進化論（しんかろん）では首の長い動物は 生存競争（せいぞんきょうそう）の為（ため）にそのフォルムを変えてきたと言う</span><span class="zh">進化論說，脖子長的動物是為了在生存競爭中活下去，才慢慢改變了自己的形狀。</span></li>
+<li><span class="ja" lang="ja">『強く望む』ことが世代を越えて いつしか形になるなら この命も無駄じゃない</span><span class="zh">如果「強烈地盼望」能夠跨越世代，不知不覺變成形狀，那這條命就不是白活的。</span></li>
+<li><span class="ja" lang="ja">空を飛び 海を渡り 僕らの夢はまだ膨らむ（ふくらむ） 誰も傷つけない 優しい夢を 素敵な夢を 君に引き継げる（ひきつげる）かな？</span><span class="zh">飛上天空、越過大海，我們的夢還在膨脹，不傷害任何人的溫柔的夢、美好的夢，能交給你嗎？</span></li>
+<li><span class="ja" lang="ja">変わらないことがあるとすれば 皆 変わってくってことじゃないかな？</span><span class="zh">如果有什麼是不變的，大概就是大家都在變吧。</span></li>
+<li><span class="ja" lang="ja">描かず（えがかず）に消した 読まずに伏せた（ふせた） 夢をもう一度広げよう</span><span class="zh">把沒畫完就擦掉、沒讀完就合上的夢，再展開一次。</span></li>
+<li><span class="ja" lang="ja">空を飛び 月を歩き それでも自然に脅かされる（おびやかされる）</span><span class="zh">飛上天空、走在月亮上，即使還是會被大自然威脅。</span></li>
+<li><span class="ja" lang="ja">すべて受け入れて 見果てぬ（みはてぬ）夢を 素敵な夢を 君と見ていたい</span><span class="zh">全部接受，想和你一起看那個看不到盡頭的、美好的夢。</span></li>
+<li><span class="ja" lang="ja">今日も廻ってる（まわってる） あぁ この世界 愛しき（いとしき）世界 君と明日（あした）も廻していこう（まわしていこう）</span><span class="zh">今天也在轉動啊，這個世界，可愛的世界，明天也和你一起轉下去吧。</span></li></ul>
+      <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+    </div>
+  </article>
+
+  <section class="rest" id="rest">
+    <h2>第 13–24 首</h2>
+    <p class="index-sub">解析陸續更新，先聽歌：每首附 Spotify 連結，連過去可聽完整首（免費版有廣告），有官方影片的也附 YouTube 連結。</p>
+    <ul>
+      <li><img class="album-thumb" src="assets/img-18.jpg" alt="《[(an imitation) blood orange]》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">13</span> <span lang="ja">Happy Song</span></span><small>快樂之歌 · 《[(an imitation) blood orange]》2012</small><span class="rest-links"><a href="https://open.spotify.com/track/0ddMjUvlEnWDE5gS9mAFDb" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=31GVSIK93V4" target="_blank" rel="noopener">YouTube 現場版 ↗</a></span></div></li>
+      <li><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">14</span> <span lang="ja">空也上人</span></span><small>空也上人 · 《産声》2026</small><span class="rest-links"><a href="https://open.spotify.com/track/0PoeERamigJ9ugWg9syjxM" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a></span></div></li>
+      <li><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">15</span> <span lang="ja">Stupid hero</span></span><small>愚蠢的英雄 · 《産声》2026</small><span class="rest-links"><a href="https://open.spotify.com/track/3kNw4g7esIOa2EMy595lIz" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=knQIT2a12g8" target="_blank" rel="noopener">YouTube 官方音源 ↗</a></span></div></li>
+      <li><img class="album-thumb" src="assets/img-19.jpg" alt="《重力と呼吸》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">16</span> <span lang="ja">海にて、心は裸になりたがる</span></span><small>在海邊，心想赤裸 · 《重力と呼吸》2018</small><span class="rest-links"><a href="https://open.spotify.com/track/31SBsFt46Z0kpk5SekDnp0" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=I-GEkUtWchM" target="_blank" rel="noopener">YouTube 現場版 ↗</a></span></div></li>
+      <li><img class="album-thumb" src="assets/img-19.jpg" alt="《重力と呼吸》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">17</span> <span lang="ja">皮膚呼吸</span></span><small>皮膚呼吸 · 《重力と呼吸》2018</small><span class="rest-links"><a href="https://open.spotify.com/track/4974rmBR1y7nhUPpOZ7BAd" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=y6AF3yPDtQA" target="_blank" rel="noopener">YouTube 現場版 ↗</a></span></div></li>
+      <li><img class="album-thumb" src="assets/img-20.jpg" alt="《DISCOVERY》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">18</span> <span lang="ja">I&#x27;LL BE</span></span><small>我會在 · 《DISCOVERY》1999</small><span class="rest-links"><a href="https://open.spotify.com/track/1e0BL6iLQdqd4bkq2hwcsY" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=5XqeYHNSgYE" target="_blank" rel="noopener">YouTube MV ↗</a></span></div></li>
+      <li><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">19</span> <span lang="ja">Again</span></span><small>再一次 · 《産声》2026</small><span class="rest-links"><a href="https://open.spotify.com/track/1K2WDtqX9flfGGktr4sCRU" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=-euyxC1IY1A" target="_blank" rel="noopener">YouTube 官方音源 ↗</a></span></div></li>
+      <li><img class="album-thumb" src="assets/img-15.jpg" alt="《IT&#x27;S A WONDERFUL WORLD》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">20</span> <span lang="ja">蘇生</span></span><small>甦生 · 《IT&#x27;S A WONDERFUL WORLD》2002</small><span class="rest-links"><a href="https://open.spotify.com/track/584MNUeyqSAvSYC8FfyxVt" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=xpqHdangb6Q" target="_blank" rel="noopener">YouTube 官方音源 ↗</a></span></div></li>
+      <li><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">21</span> <span lang="ja">産声</span></span><small>產聲 · 《産声》2026</small><span class="rest-links"><a href="https://open.spotify.com/track/2lBKHMqsKmg6GtqBRoW9Z2" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=Yy94N8JUdEI" target="_blank" rel="noopener">YouTube MV ↗</a></span></div></li>
+      <li><img class="album-thumb" src="assets/img-15.jpg" alt="《IT&#x27;S A WONDERFUL WORLD》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">22</span> <span lang="ja">It&#x27;s a wonderful world</span></span><small>美好的世界 · 《IT&#x27;S A WONDERFUL WORLD》2002</small><span class="rest-links"><a href="https://open.spotify.com/track/1YEEj8GD6t7EL314SxZzj1" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a></span></div><span class="encore">安可</span></li>
+      <li><img class="album-thumb" src="assets/img-14.jpg" alt="《REFLECTION》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">23</span> <span lang="ja">足音 ～Be Strong</span></span><small>腳步聲 ～Be Strong · 《REFLECTION》2015</small><span class="rest-links"><a href="https://open.spotify.com/track/3TCLiO5SYJ13ICjdPj6PE8" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=ShhoC3nHX8E" target="_blank" rel="noopener">YouTube MV ↗</a></span></div><span class="encore">安可</span></li>
+      <li><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">24</span> <span lang="ja">家族</span></span><small>家族 · 《産声》2026</small><span class="rest-links"><a href="https://open.spotify.com/track/4NjabZBJt0UQmSxnuCUuio" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=fx4aOAYmoSU" target="_blank" rel="noopener">YouTube 官方音源 ↗</a></span></div><span class="encore">安可</span></li>
+    </ul>
+    <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+  </section>
+
+  <footer>
+    <p>12/26 台北見。</p>
+    <p>Saturday in the Taipei park · 2026 年 12 月 26 日（六）台北小巨蛋。歌詞版權屬原權利人；本站節錄關鍵句並附中譯，供演唱會前聆聽參考。頁面內嵌試聽為 30 秒，Spotify 連結連過去可聽完整首（免費版有廣告）；YouTube 連結為官方頻道或官方音源。</p>
+    <div class="end-credit">
+      <div class="credit-logo" aria-hidden="true">
+        <svg width="64" height="40" viewBox="0 0 64 40" role="presentation" focusable="false">
+          <circle cx="24" cy="20" r="16" fill="var(--accent)"></circle>
+          <circle cx="40" cy="20" r="16" fill="var(--amber)" fill-opacity="0.75"></circle>
+        </svg>
+      </div>
+      <p class="credit-name">Augu × 日和</p>
+      <p class="credit-line" lang="ja">このサイトは、MF製作委員会の提供でお送りしました。</p>
+    </div>
+  </footer>
+</div>
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.preview-btn');
+  function close(btn) {
+    var box = document.getElementById(btn.getAttribute('aria-controls'));
+    if (box) { box.hidden = true; box.innerHTML = ''; }
+    btn.setAttribute('aria-expanded', 'false');
+    btn.textContent = '▶ 頁面試聽 30 秒';
+  }
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var box = document.getElementById(btn.getAttribute('aria-controls'));
+      if (!box) return;
+      if (btn.getAttribute('aria-expanded') === 'true') { close(btn); return; }
+      buttons.forEach(function (other) { if (other !== btn) close(other); });
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://open.spotify.com/embed/track/' + btn.getAttribute('data-track') + '?utm_source=generator';
+      iframe.title = 'Spotify 試聽播放器';
+      iframe.loading = 'lazy';
+      iframe.setAttribute('allow', 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture');
+      box.innerHTML = '';
+      box.appendChild(iframe);
+      box.hidden = false;
+      btn.setAttribute('aria-expanded', 'true');
+      btn.textContent = '收起試聽';
+    });
+  });
+})();
+</script>
+</body>
+</html>

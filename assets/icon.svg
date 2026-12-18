@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1600">
+  <title>Saturday in the Taipei Park</title>
+  <desc>Two overlapping circles in sage green and warm tan, with a white musical note in the olive overlap.</desc>
+  <defs>
+    <clipPath id="leftCircle">
+      <circle cx="550" cy="800" r="450"/>
+    </clipPath>
+  </defs>
+  <!-- left circle: sage green -->
+  <circle cx="550" cy="800" r="450" fill="#b7c0a4"/>
+  <!-- right circle: warm tan -->
+  <circle cx="1050" cy="800" r="450" fill="#d8c297"/>
+  <!-- overlap: olive-tan (right circle clipped by left circle) -->
+  <circle cx="1050" cy="800" r="450" fill="#b5a974" clip-path="url(#leftCircle)"/>
+  <!-- musical note: white -->
+  <g fill="#ffffff">
+    <rect x="828" y="580" width="30" height="400"/>
+    <ellipse cx="750" cy="980" rx="105" ry="72" transform="rotate(-18 750 980)"/>
+    <path d="M 858,580 C 960,590 1010,660 995,760 C 975,690 920,640 858,625 Z"/>
+  </g>
+</svg>

@@ -62,22 +62,32 @@
   .index-text strong { font-family:var(--serif); font-size:1rem; overflow-wrap:anywhere; }
   .index-text small { color:var(--muted); font-size:.82rem; }
 
-  .album-dist { padding:34px 0 6px; }
-  .album-dist h2 { font-family:var(--serif); font-size:1.45rem; margin:0 0 4px; }
-  .dist-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin:0; padding:0; list-style:none; }
-  .dist-item { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
-  .dist-item:first-child { grid-column:1 / -1; }
-  .dist-head { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 12px; }
-  .dist-album { font-family:var(--serif); font-weight:700; font-size:1.05rem; overflow-wrap:anywhere; }
-  .dist-year { color:var(--muted); font-size:.9rem; }
-  .dist-count { margin-left:auto; font-family:var(--serif); font-weight:700; color:var(--accent); white-space:nowrap; }
-  .dist-bar { height:6px; border-radius:999px; background:var(--surface2); border:1px solid var(--line); margin:10px 0 12px; overflow:hidden; }
-  .dist-bar span { display:block; height:100%; background:var(--accent); border-radius:999px; }
-  .dist-songs { list-style:none; margin:0; padding:0; display:grid; gap:4px 24px; }
-  .dist-item:first-child .dist-songs { grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); }
-  .dist-songs li { display:flex; gap:10px; align-items:baseline; line-height:1.55; }
-  .dist-num { font-family:var(--serif); font-weight:700; color:var(--accent); min-width:1.6em; text-align:right; flex:none; }
-  @media (max-width:700px) { .dist-grid { grid-template-columns:1fr; } }
+  .album-dist { border-top:1px solid var(--line); margin-top:56px; padding:36px 0 4px; max-width:780px; }
+  .album-dist h2 { font-family:var(--serif); font-size:1.3rem; margin:0 0 4px; }
+  .album-dist .index-sub { font-size:.9rem; margin-bottom:14px; }
+  .dist-chart { list-style:none; margin:0; padding:8px 20px; background:var(--surface);
+    border:1px solid var(--line); border-radius:14px; }
+  .dist-row { display:grid; grid-template-columns:220px 1fr 3em;
+    grid-template-areas:"label track count" ". songs songs";
+    column-gap:14px; align-items:center; padding:9px 0; }
+  .dist-row + .dist-row { border-top:1px solid var(--line); }
+  .dist-label { grid-area:label; line-height:1.4; }
+  .dist-album { font-family:var(--serif); font-weight:700; font-size:.95rem; overflow-wrap:anywhere; }
+  .dist-year { color:var(--muted); font-size:.82rem; margin-left:6px; white-space:nowrap; }
+  .dist-track { grid-area:track; height:16px; background:var(--surface2); border-radius:4px; }
+  .dist-fill { display:block; height:100%; border-radius:4px;
+    background:color-mix(in srgb, var(--accent) 45%, var(--surface)); }
+  .dist-row--top .dist-fill { background:var(--accent); }
+  .dist-count { grid-area:count; font-family:var(--serif); font-weight:700;
+    color:var(--accent); text-align:right; white-space:nowrap; }
+  .dist-songs { grid-area:songs; margin:4px 0 0; font-size:.8rem; line-height:1.55; color:var(--muted); }
+  @media (max-width:640px) {
+    .dist-chart { padding:6px 16px; }
+    .dist-row { grid-template-columns:1fr 3em;
+      grid-template-areas:"label count" "track track" "songs songs"; }
+    .dist-track { margin-top:6px; }
+    .dist-songs { margin-top:5px; }
+  }
 
   .song { display:grid; grid-template-columns:360px 1fr; gap:36px; padding:52px 0 8px;
     border-top:1px solid var(--line); margin-top:44px; scroll-margin-top:16px; }
@@ -171,85 +181,6 @@
       一起來這個 Innocent world。</p>
     </blockquote>
   </header>
-
-  <section class="album-dist" aria-label="歌單的專輯分布">
-    <h2>歌單的專輯分布</h2>
-    <p class="index-sub">這次演唱會的 24 首歌，來自 8 張專輯。快一半是 2026 年新專輯《産聲》的歌。</p>
-    <ul class="dist-grid">
-      <li class="dist-item">
-        <div class="dist-head"><span class="dist-album" lang="ja">《産聲》</span><span class="dist-year">2026</span><span class="dist-count">11 首</span></div>
-        <div class="dist-bar" aria-hidden="true"><span style="width:45.8%"></span></div>
-        <ul class="dist-songs" lang="ja">
-          <li><span class="dist-num">1.</span><span>キングスネークの憂鬱</span></li>
-          <li><span class="dist-num">5.</span><span>Saturday</span></li>
-          <li><span class="dist-num">7.</span><span>ウスバカゲロウ</span></li>
-          <li><span class="dist-num">8.</span><span>Glastonbury</span></li>
-          <li><span class="dist-num">10.</span><span>平熱</span></li>
-          <li><span class="dist-num">11.</span><span>禁断の実</span></li>
-          <li><span class="dist-num">14.</span><span>空也上人</span></li>
-          <li><span class="dist-num">15.</span><span>Stupid hero</span></li>
-          <li><span class="dist-num">19.</span><span>Again</span></li>
-          <li><span class="dist-num">21.</span><span>産声</span></li>
-          <li><span class="dist-num">24.</span><span>家族</span></li>
-        </ul>
-      </li>
-      <li class="dist-item">
-        <div class="dist-head"><span class="dist-album" lang="ja">《IT'S A WONDERFUL WORLD》</span><span class="dist-year">2002</span><span class="dist-count">4 首</span></div>
-        <div class="dist-bar" aria-hidden="true"><span style="width:16.7%"></span></div>
-        <ul class="dist-songs" lang="ja">
-          <li><span class="dist-num">3.</span><span>ファスナー</span></li>
-          <li><span class="dist-num">6.</span><span>youthful days</span></li>
-          <li><span class="dist-num">20.</span><span>蘇生</span></li>
-          <li><span class="dist-num">22.</span><span>It's a wonderful world</span></li>
-        </ul>
-      </li>
-      <li class="dist-item">
-        <div class="dist-head"><span class="dist-album" lang="ja">《REFLECTION》</span><span class="dist-year">2015</span><span class="dist-count">3 首</span></div>
-        <div class="dist-bar" aria-hidden="true"><span style="width:12.5%"></span></div>
-        <ul class="dist-songs" lang="ja">
-          <li><span class="dist-num">2.</span><span>FIGHT CLUB</span></li>
-          <li><span class="dist-num">12.</span><span>進化論</span></li>
-          <li><span class="dist-num">23.</span><span>足音 ～Be Strong</span></li>
-        </ul>
-      </li>
-      <li class="dist-item">
-        <div class="dist-head"><span class="dist-album" lang="ja">《重力と呼吸》</span><span class="dist-year">2018</span><span class="dist-count">2 首</span></div>
-        <div class="dist-bar" aria-hidden="true"><span style="width:8.3%"></span></div>
-        <ul class="dist-songs" lang="ja">
-          <li><span class="dist-num">16.</span><span>海にて、心は裸になりたがる</span></li>
-          <li><span class="dist-num">17.</span><span>皮膚呼吸</span></li>
-        </ul>
-      </li>
-      <li class="dist-item">
-        <div class="dist-head"><span class="dist-album" lang="ja">《シフクノオト》</span><span class="dist-year">2004</span><span class="dist-count">1 首</span></div>
-        <div class="dist-bar" aria-hidden="true"><span style="width:4.2%"></span></div>
-        <ul class="dist-songs" lang="ja">
-          <li><span class="dist-num">4.</span><span>くるみ -for the film- 幸福な食卓</span></li>
-        </ul>
-      </li>
-      <li class="dist-item">
-        <div class="dist-head"><span class="dist-album" lang="ja">《Q》</span><span class="dist-year">2000</span><span class="dist-count">1 首</span></div>
-        <div class="dist-bar" aria-hidden="true"><span style="width:4.2%"></span></div>
-        <ul class="dist-songs" lang="ja">
-          <li><span class="dist-num">9.</span><span>ロードムービー</span></li>
-        </ul>
-      </li>
-      <li class="dist-item">
-        <div class="dist-head"><span class="dist-album" lang="ja">《[(an imitation) blood orange]》</span><span class="dist-year">2012</span><span class="dist-count">1 首</span></div>
-        <div class="dist-bar" aria-hidden="true"><span style="width:4.2%"></span></div>
-        <ul class="dist-songs" lang="ja">
-          <li><span class="dist-num">13.</span><span>Happy Song</span></li>
-        </ul>
-      </li>
-      <li class="dist-item">
-        <div class="dist-head"><span class="dist-album" lang="ja">《DISCOVERY》</span><span class="dist-year">1999</span><span class="dist-count">1 首</span></div>
-        <div class="dist-bar" aria-hidden="true"><span style="width:4.2%"></span></div>
-        <ul class="dist-songs" lang="ja">
-          <li><span class="dist-num">18.</span><span>I'LL BE</span></li>
-        </ul>
-      </li>
-    </ul>
-  </section>
 
   <nav class="index" id="index" aria-label="歌單目錄">
     <p class="index-sub">依演唱會歌單順序，點歌名跳到該首解析。第 13–24 首在頁尾，先放聆聽連結。</p>
@@ -793,6 +724,61 @@
       <li><img class="album-thumb" src="assets/img-13.jpg" alt="《産声》專輯封面" width="52" height="52" loading="lazy"><div class="rest-main"><span class="rest-title"><span class="rest-num">24</span> <span lang="ja">家族</span></span><small>家族 · 《産声》2026</small><span class="rest-links"><a href="https://open.spotify.com/track/4NjabZBJt0UQmSxnuCUuio" target="_blank" rel="noopener">Spotify 聽完整首 ↗</a><a href="https://www.youtube.com/watch?v=fx4aOAYmoSU" target="_blank" rel="noopener">YouTube 官方音源 ↗</a></span></div><span class="encore">安可</span></li>
     </ul>
     <p class="back-index"><a href="#index">↑ 回目錄</a></p>
+  </section>
+
+  <section class="album-dist" aria-label="歌單的專輯分布">
+    <h2>歌單的專輯分布</h2>
+    <p class="index-sub">這次演唱會的 24 首歌，來自 8 張專輯。快一半是 2026 年新專輯《産声》的歌。</p>
+    <ul class="dist-chart">
+      <li class="dist-row dist-row--top">
+        <div class="dist-label"><span class="dist-album" lang="ja">《産聲》</span><span class="dist-year">2026</span></div>
+        <div class="dist-track" aria-hidden="true"><span class="dist-fill" style="width:100%"></span></div>
+        <div class="dist-count">11 首</div>
+        <p class="dist-songs" lang="ja">1. キングスネークの憂鬱 · 5. Saturday · 7. ウスバカゲロウ · 8. Glastonbury · 10. 平熱 · 11. 禁断の実 · 14. 空也上人 · 15. Stupid hero · 19. Again · 21. 産声 · 24. 家族</p>
+      </li>
+      <li class="dist-row">
+        <div class="dist-label"><span class="dist-album" lang="ja">《IT'S A WONDERFUL WORLD》</span><span class="dist-year">2002</span></div>
+        <div class="dist-track" aria-hidden="true"><span class="dist-fill" style="width:36.4%"></span></div>
+        <div class="dist-count">4 首</div>
+        <p class="dist-songs" lang="ja">3. ファスナー · 6. youthful days · 20. 蘇生 · 22. It's a wonderful world</p>
+      </li>
+      <li class="dist-row">
+        <div class="dist-label"><span class="dist-album" lang="ja">《REFLECTION》</span><span class="dist-year">2015</span></div>
+        <div class="dist-track" aria-hidden="true"><span class="dist-fill" style="width:27.3%"></span></div>
+        <div class="dist-count">3 首</div>
+        <p class="dist-songs" lang="ja">2. FIGHT CLUB · 12. 進化論 · 23. 足音 ～Be Strong</p>
+      </li>
+      <li class="dist-row">
+        <div class="dist-label"><span class="dist-album" lang="ja">《重力と呼吸》</span><span class="dist-year">2018</span></div>
+        <div class="dist-track" aria-hidden="true"><span class="dist-fill" style="width:18.2%"></span></div>
+        <div class="dist-count">2 首</div>
+        <p class="dist-songs" lang="ja">16. 海にて、心は裸になりたがる · 17. 皮膚呼吸</p>
+      </li>
+      <li class="dist-row">
+        <div class="dist-label"><span class="dist-album" lang="ja">《シフクノオト》</span><span class="dist-year">2004</span></div>
+        <div class="dist-track" aria-hidden="true"><span class="dist-fill" style="width:9.1%"></span></div>
+        <div class="dist-count">1 首</div>
+        <p class="dist-songs" lang="ja">4. くるみ -for the film- 幸福な食卓</p>
+      </li>
+      <li class="dist-row">
+        <div class="dist-label"><span class="dist-album" lang="ja">《Q》</span><span class="dist-year">2000</span></div>
+        <div class="dist-track" aria-hidden="true"><span class="dist-fill" style="width:9.1%"></span></div>
+        <div class="dist-count">1 首</div>
+        <p class="dist-songs" lang="ja">9. ロードムービー</p>
+      </li>
+      <li class="dist-row">
+        <div class="dist-label"><span class="dist-album" lang="ja">《[(an imitation) blood orange]》</span><span class="dist-year">2012</span></div>
+        <div class="dist-track" aria-hidden="true"><span class="dist-fill" style="width:9.1%"></span></div>
+        <div class="dist-count">1 首</div>
+        <p class="dist-songs" lang="ja">13. Happy Song</p>
+      </li>
+      <li class="dist-row">
+        <div class="dist-label"><span class="dist-album" lang="ja">《DISCOVERY》</span><span class="dist-year">1999</span></div>
+        <div class="dist-track" aria-hidden="true"><span class="dist-fill" style="width:9.1%"></span></div>
+        <div class="dist-count">1 首</div>
+        <p class="dist-songs" lang="ja">18. I'LL BE</p>
+      </li>
+    </ul>
   </section>
 
   <footer>

@@ -2,7 +2,7 @@
 
 > Mr.Children Tour 2026「Saturday in the park」台北場歌單解析網站（公開、唯讀）。
 > 演唱會：2026-12-26（六）17:00 台北小巨蛋（Yo 參加 12/26 場；12/27 16:00 為第二場）。歌單以橫濱 2026-12-02 場為準（setlist.fm），1–21 主歌、22–24 安可。
-> **現況凍結：第 1–13 首已完成上站；接到 Yo 通知前，不要改任何程式碼，也不要開始寫第 14 首。**
+> **現況凍結：第 1–14 首已完成上站；接到 Yo 通知前，不要改任何程式碼，也不要開始寫第 15 首。**
 > **每次更新都要先得 Yo 確認。**
 
 ## 1. 專案檔案結構
@@ -11,9 +11,9 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 | 檔案 | 內容 |
 |---|---|
-| `index.html`（881 行） | 整站：HTML + CSS + JS + 全部歌曲資料都嵌在裡面 |
+| `index.html`（924 行） | 整站：HTML + CSS + JS + 全部歌曲資料都嵌在裡面 |
 | `assets/icon.svg` | favicon（鼠尾草綠雙圈＋白色音符） |
-| `assets/img-01.webp`–`img-13.webp` | 第 1–13 首的解說插圖（webp） |
+| `assets/img-01.webp`–`img-14.webp` | 第 1–14 首的解說插圖（webp） |
 | `assets/img-13.jpg`–`img-20.jpg` | 8 張專輯封面（jpg，依專輯重複使用） |
 | `README.md` | 專案說明＋網站異動紀錄（每次更新加一筆） |
 | `media-generation-*` | icon 製作過程暫存檔，不屬於網站 |
@@ -39,7 +39,7 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 - 貼文格式：網站將個人抒發的一句話獨立為置頂 `blockquote.song-quote`（淡底 `--surface2`＋暖琥珀左飾線 `--amber`，第 1–13 首沿用原版文字，日後新曲撰寫可延續 Yo 與坂井泉水清澈溫柔的抒發語氣）；下方接歌詞解說正文，不要加「一件事：」標籤；結尾固定為「12/26 台北見。」（Yo 決定，不可改）。
 - 關鍵歌詞：每首 10–15 句，依歌中順序，每句對照 Oricon 歌詞頁核實；難字加平假名（全形括號，緊接漢字後）。「明日」在〈進化論〉讀 あした、在〈くるみ〉讀 あす——按歌決定，查 marumaru 歌詞。
 - 專輯／年份：務必對照專輯曲目表核實，絕不可憑記憶寫。（曾出錯：FIGHT CLUB 是《REFLECTION》2015，不是《IT'S A WONDERFUL WORLD》2002。）
-- 連結：Spotify 24 首全數已核實（對照專輯曲目表）；YouTube 只放官方（官方頻道或官方音源，15 首有）；Threads 連結只放 Yo 已發的貼文（目前 1–7 首；8–13 首待 Yo 發文後再補）。
+- 連結：Spotify 24 首全數已核實（對照專輯曲目表）；YouTube 只放官方（官方頻道或官方音源，15 首有）；Threads 連結只放 Yo 已發的貼文（目前 1–7 首；8–14 首待 Yo 發文後再補）。
 - 設計慣例（保留）：鼠尾草綠底＋白卡＋深綠重點色；標題 Noto Serif TC/JP，內文 Noto Sans TC；支援深色模式；唯讀站，不要加編輯按鈕；頁尾署名「Augu × 日和」＋「このサイトは、MF製作委員会の提供でお送りしました。」；GA4（G-PVSPS4723V）只在 GitHub Pages 版。
 - 避開：不要用 muse.ai 版網址（已棄用，GitHub Pages 才是正式版）；不要改結尾句；不要把未經 Yo 確認的內容上線。
 - 歡迎詞：首頁 blockquote，歌詞形式，最新版結尾是「一起來這個 Innocent world。」——Yo 會持續改詞，改前先問他。
@@ -47,7 +47,7 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 ## 4. 完成進度
 
-第 1–13 首已完成（第 1–12 首含貼文＋插圖＋IG 卡＋關鍵歌詞；第 13 首已完成貼文＋插圖＋關鍵歌詞，IG 卡另行製作）：
+第 1–14 首已完成（第 1–12 首含貼文＋插圖＋IG 卡＋關鍵歌詞；第 13–14 首已完成貼文＋插圖＋關鍵歌詞，IG 卡另行製作）：
 
 | # | 歌名 | 專輯（年） | 狀態 |
 |---|---|---|---|
@@ -64,10 +64,11 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 | 11 | 禁断の実（禁忌的果實） | 《産声》2026 | done |
 | 12 | 進化論（進化論） | 《REFLECTION》2015 | done |
 | 13 | Happy Song（快樂之歌） | 《[(an imitation) blood orange]》2012 | done |
+| 14 | 空也上人（空也上人） | 《産声》2026 | done |
 
-第 14 首以後（曲序固定，依演唱會歌單）：
+第 15 首以後（曲序固定，依演唱會歌單）：
 
-- 14 空也上人《産声》2026 · 15 Stupid hero《産声》2026 · 16 海にて、心は裸になりたがる《重力と呼吸》2018 · 17 皮膚呼吸《重力と呼吸》2018 · 18 I'LL BE《DISCOVERY》1999 · 19 Again《産声》2026 · 20 蘇生《IT'S A WONDERFUL WORLD》2002 · 21 産声《産声》2026 · 22 It's a wonderful world《IT'S A WONDERFUL WORLD》2002（安可）· 23 足音 ～Be Strong《REFLECTION》2015（安可）· 24 家族《産声》2026（安可）
+- 15 Stupid hero《産声》2026 · 16 海にて、心は裸になりたがる《重力と呼吸》2018 · 17 皮膚呼吸《重力と呼吸》2018 · 18 I'LL BE《DISCOVERY》1999 · 19 Again《産声》2026 · 20 蘇生《IT'S A WONDERFUL WORLD》2002 · 21 産声《産声》2026 · 22 It's a wonderful world《IT'S A WONDERFUL WORLD》2002（安可）· 23 足音 ～Be Strong《REFLECTION》2015（安可）· 24 家族《産声》2026（安可）
 
 專輯分布（24 首／8 張，已完整列在頁底，不用改）：《産声》11、《IT'S A WONDERFUL WORLD》4、《REFLECTION》3、《重力と呼吸》2、《シフクノオト》1、《Q》1、《[(an imitation) blood orange]》1、《DISCOVERY》1。
 

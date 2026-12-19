@@ -1,0 +1,94 @@
+# HANDOFF — Saturday in the Taipei Park 歌詞網站交接規格書
+
+> Mr.Children Tour 2026「Saturday in the park」台北場歌單解析網站（公開、唯讀）。
+> 演唱會：2026-12-26（六）17:00 台北小巨蛋（Yo 參加 12/26 場；12/27 16:00 為第二場）。歌單以橫濱 2026-12-02 場為準（setlist.fm），1–21 主歌、22–24 安可。
+> **現況凍結：接到 Yo 通知前，不要改任何程式碼，也不要開始寫第 13 首。**
+> **每次更新都要先得 Yo 確認。**
+
+## 1. 專案檔案結構
+
+Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分支根目錄部署，**無 build 步驟、無框架**。
+
+| 檔案 | 內容 |
+|---|---|
+| `index.html`（836 行） | 整站：HTML + CSS + JS + 全部歌曲資料都嵌在裡面 |
+| `assets/icon.svg` | favicon（鼠尾草綠雙圈＋白色音符） |
+| `assets/img-01.webp`–`img-12.webp` | 第 1–12 首的解說插圖（webp） |
+| `assets/img-13.jpg`–`img-20.jpg` | 8 張專輯封面（jpg，依專輯重複使用） |
+| `README.md` | 專案說明＋網站異動紀錄（每次更新加一筆） |
+| `media-generation-*` | icon 製作過程暫存檔，不屬於網站 |
+
+專輯封面對照：13《産声》· 14《REFLECTION》· 15《IT'S A WONDERFUL WORLD》· 16《シフクノオト》· 17《Q》· 18《[(an imitation) blood orange]》· 19《重力と呼吸》· 20《DISCOVERY》。
+
+內容主檔（不在 repo，在工作區）：`workspace/goals/mr-children-december-26-concert-setlist-discussion/hidden_files/` 下的 `setlist.json`（24 首歌的結構化資料）、`spotify-tracks.json`、`youtube-tracks.json`、`threads-post-plan.json`。工作稿在「歌單解析空間」（space），網站是公開唯讀版。
+
+## 2. 單首歌曲的資料欄位（setlist.json）
+
+`*` 為必填。
+
+- `number`*（int，1–24）、`title_ja`*（日文原名，含 `-for the film-` 等副標）、`title_zh`*（中文譯名）、`album`*、`album_year`*（int，**須對照專輯曲目表核實，不可憑記憶寫**）、`encore`（bool，22–24 為 true）、`note`（一句話，專輯／發行背景）、`post`*（貼文全文，見 §3）、`post_image`（解說插圖路徑）、`key_lines`*（陣列，10–15 句，見 §3）、`ig_card`（IG 卡圖路徑）、`status`（`done` / `pending`）、`verified`（bool）。
+
+`key_lines` 每項：`{ "ja": "日文歌詞（難字後加全形括號平假名）", "zh": "中文翻譯" }`。
+
+網站 `index.html` 內每首歌是 `<article class="song" id="song-N">`，結構：`.song-media`（插圖）→ `.album-line`（專輯封面 thumb＋`第 N 首`＋`《專輯》· 年份`）→ `h2[lang=ja]`（日文歌名）→ `.title-zh` → `.note` → `.listen`（試聽按鈕＋Spotify／YouTube／Threads 連結）→ `.post`（貼文段落，末段為粗體結尾）→ `h3 關鍵歌詞`＋`ul.key-lines` → `.back-index`（↑ 回目錄）。
+
+## 3. 風格與文案規則
+
+- 語氣：溫柔、真誠、不浮誇，像跟同好聊天，不寫論文。貼文是「心境」解讀，不是逐句講解。
+- 翻譯標準：意思第一、語氣第二、押韻第三，絕不硬押；先定整首歌的情感弧線再逐句譯，譯完以中文讀者角度重讀一遍。偶爾可用諧音梗。
+- 貼文格式：歌詞解說＋一件個人感想，直接寫，不要加「一件事：」標籤；結尾固定為「12/26 台北見。」（Yo 決定，不可改）。
+- 關鍵歌詞：每首 10–15 句，依歌中順序，每句對照 Oricon 歌詞頁核實；難字加平假名（全形括號，緊接漢字後）。「明日」在〈進化論〉讀 あした、在〈くるみ〉讀 あす——按歌決定，查 marumaru 歌詞。
+- 專輯／年份：務必對照專輯曲目表核實，絕不可憑記憶寫。（曾出錯：FIGHT CLUB 是《REFLECTION》2015，不是《IT'S A WONDERFUL WORLD》2002。）
+- 連結：Spotify 24 首全數已核實（對照專輯曲目表）；YouTube 只放官方（官方頻道或官方音源，15 首有）；Threads 連結只放 Yo 已發的貼文（目前 1–7 首；8–12 首 Yo 自己手工貼，貼完再補）。
+- 設計慣例（保留）：鼠尾草綠底＋白卡＋深綠重點色；標題 Noto Serif TC/JP，內文 Noto Sans TC；支援深色模式；唯讀站，不要加編輯按鈕；頁尾署名「Augu × 日和」＋「このサイトは、MF製作委員会の提供でお送りしました。」；GA4（G-PVSPS4723V）只在 GitHub Pages 版。
+- 避開：不要用 muse.ai 版網址（已棄用，GitHub Pages 才是正式版）；不要改結尾句；不要把未經 Yo 確認的內容上線。
+- 歡迎詞：首頁 blockquote，歌詞形式，最新版結尾是「一起來這個 Innocent world。」——Yo 會持續改詞，改前先問他。
+- 聯絡信箱：saturdayintheparktp@gmail.com（網站讀者專用），尚未上站，待 Yo 確認後加入。
+
+## 4. 完成進度
+
+第 1–12 首全部完成（貼文＋插圖＋IG 卡＋關鍵歌詞，已上站）：
+
+| # | 歌名 | 專輯（年） | 狀態 |
+|---|---|---|---|
+| 1 | キングスネークの憂鬱（王蛇的憂鬱） | 《産声》2026 | done |
+| 2 | FIGHT CLUB（鬥陣俱樂部） | 《REFLECTION》2015 | done |
+| 3 | ファスナー（拉鍊） | 《IT'S A WONDERFUL WORLD》2002 | done |
+| 4 | くるみ -for the film- 幸福な食卓（胡桃） | 《シフクノオト》2004 | done |
+| 5 | Saturday（星期六） | 《産声》2026 | done |
+| 6 | youthful days（青春歲月） | 《IT'S A WONDERFUL WORLD》2002 | done |
+| 7 | ウスバカゲロウ（薄翅蜉蝣） | 《産声》2026 | done |
+| 8 | Glastonbury（格拉斯頓伯里） | 《産声》2026 | done |
+| 9 | ロードムービー（公路電影） | 《Q》2000 | done |
+| 10 | 平熱（平常體溫） | 《産声》2026 | done |
+| 11 | 禁断の実（禁忌的果實） | 《産声》2026 | done |
+| 12 | 進化論（進化論） | 《REFLECTION》2015 | done |
+
+第 13 首以後（曲序固定，依演唱會歌單）：
+
+- 13 Happy Song（快樂之歌）《[(an imitation) blood orange]》2012 —— **草稿已寫好（2026-12-18），等 Yo 批准才寫入，先不要動**
+- 14 空也上人《産声》2026 · 15 Stupid hero《産声》2026 · 16 海にて、心は裸になりたがる《重力と呼吸》2018 · 17 皮膚呼吸《重力と呼吸》2018 · 18 I'LL BE《DISCOVERY》1999 · 19 Again《産声》2026 · 20 蘇生《IT'S A WONDERFUL WORLD》2002 · 21 産声《産声》2026 · 22 It's a wonderful world《IT'S A WONDERFUL WORLD》2002（安可）· 23 足音 ～Be Strong《REFLECTION》2015（安可）· 24 家族《産声》2026（安可）
+
+專輯分布（24 首／8 張，已完整列在頁底，不用改）：《産声》11、《IT'S A WONDERFUL WORLD》4、《REFLECTION》3、《重力と呼吸》2、《シフクノオト》1、《Q》1、《[(an imitation) blood orange]》1、《DISCOVERY》1。
+
+## 5. 新增一首歌：同步更新清單與發布
+
+1. Yo 在對話中逐首討論、定稿貼文與關鍵歌詞（AI 團隊不自行定稿）。
+2. 更新 `hidden_files/setlist.json`：該首 `status` → `done`，填 `post`、`key_lines`、`note`、`post_image`、`ig_card`。
+3. 製作解說插圖 → `assets/img-NN.webp`；製作 IG 卡（v2 格式：米白底、深色大字、圖上文下、右下角淡色雙色日和頭像浮水印、歌名下加中文譯名）→ `workspace/mrchildren-ig-cards/songNN.png`。
+4. 更新 `index.html`：
+   - 在 `section.rest` 之前加入完整的 `<article class="song" id="song-N">`（照 §2 結構；`data-track` 用 Spotify track ID；YouTube 只有官方才放；Threads 連結等 Yo 發文後再補）。
+   - 在 `nav.index .index-grid` 加入該首的 `.index-item`（縮圖＋編號＋日文歌名＋中文名 · 《專輯》年份）。
+   - 從 `section.rest#rest` 的清單移除該首。
+   - 專輯分布圖不用改（已含 24 首）。
+5. `README.md` 的「網站異動紀錄」加一筆（日期＋內容）。
+6. 發布：commit 到 `main` 分支並 push（**無 build 指令**，GitHub Pages 自動部署，約 1 分鐘後生效）。驗證：開啟 https://54augu.github.io/saturday-in-the-park/ 確認新歌出現、連結正確、其餘內容未動。
+7. 短網址：https://tinyurl.com/saturday-in-the-park-tp（指向 GitHub Pages，不用改）。
+
+## 6. 其他注意事項
+
+- 工作標準：沒有「修訂版」——對話中定稿即為成品，直接寫入並讀回驗證；「已同步／已開始同步」不算完成，看到結果才算。
+- 數字先核實再發：曲序、專輯、年份、連結、計數，發出前對照來源確認，不要事後修正。
+- Threads：帳號 @augu；貼文 500 字元上限，長文拆成串；連結段落另以回覆貼在主文下（已發貼文無法編輯）。8–12 首由 Yo 手工貼。
+- Facebook：Yo 的 Facebook 貼文是社團限定，不公開；網站連結以 Threads 為主。
+- 信箱：網站讀者信箱 saturdayintheparktp@gmail.com；助理信箱 hiyoriyo@muse.ai（Yo 個人用，不要混用）。

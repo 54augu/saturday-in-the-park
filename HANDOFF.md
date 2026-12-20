@@ -11,7 +11,7 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 | 檔案 | 內容 |
 |---|---|
-| `index.html`（973 行） | 整站：HTML + CSS + JS + 全部歌曲資料都嵌在裡面 |
+| `index.html`（976 行） | 整站：HTML + CSS + JS + 全部歌曲資料都嵌在裡面 |
 | `assets/icon.svg` | favicon（鼠尾草綠雙圈＋白色音符） |
 | `assets/img-01.webp`–`img-15.webp` | 第 1–15 首的解說插圖（webp） |
 | `assets/img-13.jpg`–`img-20.jpg` | 8 張專輯封面（jpg，依專輯重複使用） |
@@ -40,7 +40,7 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 - 貼文格式：網站將個人抒發的一句話獨立為置頂 `blockquote.song-quote`（淡底 `--surface2`＋暖琥珀左飾線 `--amber`，第 1–13 首沿用原版文字，日後新曲撰寫可延續 Yo 與坂井泉水清澈溫柔的抒發語氣）；下方接歌詞解說正文，不要加「一件事：」標籤；結尾固定為「12/26 台北見。」（Yo 決定，不可改）。
 - 關鍵歌詞：每首 10–15 句，依歌中順序，每句對照 Oricon 歌詞頁核實；難字加平假名（全形括號，緊接漢字後）。「明日」在〈進化論〉讀 あした、在〈くるみ〉讀 あす——按歌決定，查 marumaru 歌詞。
 - 專輯／年份：務必對照專輯曲目表核實，絕不可憑記憶寫。（曾出錯：FIGHT CLUB 是《REFLECTION》2015，不是《IT'S A WONDERFUL WORLD》2002。）
-- 連結：Spotify 24 首全數已核實（對照專輯曲目表）；YouTube 只放官方（官方頻道或官方音源，15 首有）；Threads 連結只放 Yo 已發的貼文（目前 1–12 首；13–15 首待透過 Threads API 發布後補上）。
+- 連結：Spotify 24 首全數已核實（對照專輯曲目表）；YouTube 只放官方（官方頻道或官方音源，15 首有）；Threads 連結只放 Yo 已發的貼文（第 1–15 首已全數發布並補齊）。
 - 設計慣例（保留）：鼠尾草綠底＋白卡＋深綠重點色；標題 Noto Serif TC/JP，內文 Noto Sans TC；支援深色模式；唯讀站，不要加編輯按鈕；頁尾署名「Augu × 日和」＋「このサイトは、MF製作委員会の提供でお送りしました。」；GA4（G-PVSPS4723V）只在 GitHub Pages 版。
 - 避開：不要用 muse.ai 版網址（已棄用，GitHub Pages 才是正式版）；不要改結尾句；不要把未經 Yo 確認的內容上線。
 - 歡迎詞：首頁 blockquote，歌詞形式，最新版結尾是「一起來這個 Innocent world。」——Yo 會持續改詞，改前先問他。
@@ -92,6 +92,6 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 - 工作標準：沒有「修訂版」——對話中定稿即為成品，直接寫入並讀回驗證；「已同步／已開始同步」不算完成，看到結果才算。
 - 數字先核實再發：曲序、專輯、年份、連結、計數，發出前對照來源確認，不要事後修正。
-- Threads：帳號 @augu；貼文 500 字元上限，長文拆成串；連結段落另以回覆貼在主文下（已發貼文無法編輯）。固定回覆文案：「邊聽邊想邊寫，順著橫濱場的歌單，一首一首慢慢走進歌詞的意境裡。把這些都寫進網站了，給也想了解一下純真世界的原子們：\n\nhttps://tinyurl.com/saturday-in-the-park-tp」（《Atomic Heart》＋〈innocent world〉雙關）。第 8 首起由 Yo 手工貼，貼完回填網址。
+- Threads：帳號 @augu（已串接 Meta 官方 Threads API）；貼文 500 字元上限，長文拆成串；連結段落另以回覆貼在主文下（已發貼文無法編輯，發出前須先經 Yo 確認）。固定回覆文案：「完成第 N 首了。\n\n邊聽邊想邊寫，順著橫濱場的歌單，一首一首慢慢走進歌詞的意境裡。把這些都寫進網站了，給也想了解一下純真世界的原子們：\n\nhttps://tinyurl.com/saturday-in-the-park-tp」（《Atomic Heart》＋〈innocent world〉雙關）。第 13 首起已透過 Threads API 自動發布並回填網址。
 - Facebook：Yo 的 Facebook 貼文是社團限定，不公開；網站連結以 Threads 為主。
 - 信箱：網站讀者信箱 saturdayintheparktp@gmail.com；助理信箱 hiyoriyo@muse.ai（Yo 個人用，不要混用）。

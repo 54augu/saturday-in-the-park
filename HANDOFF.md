@@ -2,8 +2,8 @@
 
 > Mr.Children Tour 2026「Saturday in the park」台北場歌單解析網站（公開、唯讀）。
 > 演唱會：2026-12-26（六）17:00 台北小巨蛋（Yo 參加 12/26 場；12/27 16:00 為第二場）。歌單以橫濱 2026-12-02 場為準（setlist.fm），1–21 主歌、22–24 安可。
-> **現況凍結：第 1–15 首已完成上站；接到 Yo 通知前，不要改任何程式碼，也不要開始寫第 16 首。**
-> **每次更新都要先得 Yo 確認。**
+> **現況：第 1–24 首（含安可 3 首）已全數完成並推上網站；Threads 端第 1–15 首已發布並回填連結，第 16–24 首已備妥文案與 JPEG 副本，採分天／分時段穩定發布（發布後逐批回填連結）。**
+> **每次更新與對外發布都要先得 Yo 確認。**
 
 ## 1. 專案檔案結構
 
@@ -11,11 +11,11 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 | 檔案 | 內容 |
 |---|---|
-| `index.html`（976 行） | 整站：HTML + CSS + JS + 全部歌曲資料都嵌在裡面 |
+| `index.html`（1349 行） | 整站：HTML + CSS + JS + 全部 24 首歌曲資料都嵌在裡面 |
 | `assets/icon.svg` | favicon（鼠尾草綠雙圈＋白色音符） |
-| `assets/img-01.webp`–`img-15.webp` | 第 1–15 首的解說插圖（webp） |
+| `assets/img-01.webp`–`img-24.webp` | 第 1–24 首的解說插圖（webp） |
 | `assets/img-13.jpg`–`img-20.jpg` | 8 張專輯封面（jpg，依專輯重複使用） |
-| `assets/threads/img-NN.jpg` | 供 Threads API 附圖發文用的公開 JPEG 副本 |
+| `assets/threads/img-13.jpg`–`img-24.jpg` | 供 Threads API 附圖發文用的公開 JPEG 副本 |
 | `README.md` | 專案說明＋網站異動紀錄（每次更新加一筆） |
 | `media-generation-*` | icon 製作過程暫存檔，不屬於網站 |
 
@@ -31,16 +31,16 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 `key_lines` 每項：`{ "ja": "日文歌詞（難字後加全形括號平假名）", "zh": "中文翻譯" }`。
 
-網站 `index.html` 內每首歌是 `<article class="song" id="song-N">`，結構：`.song-media`（插圖）→ `.album-line`（專輯封面 thumb＋`第 N 首`＋`《專輯》· 年份`）→ `h2[lang=ja]`（日文歌名）→ `.title-zh` → `.note` → `.listen`（試聽按鈕＋Spotify／YouTube／Threads 連結）→ `blockquote.song-quote`（置頂引用一句話，淡底 `--surface2`＋暖琥珀左飾線 `--amber`）→ `.post`（貼文段落，末段為粗體結尾）→ `h3 關鍵歌詞`＋`ul.key-lines` → `.back-index`（↑ 回目錄）。
+網站 `index.html` 內每首歌是 `<article class="song" id="song-N">`，結構：`.song-media`（插圖）→ `.album-line`（專輯封面 thumb＋`第 N 首`＋`《專輯》· 年份`，安可曲附 `.encore` 標章）→ `h2[lang=ja]`（日文歌名）→ `.title-zh` → `.note` → `.listen`（試聽按鈕＋Spotify／YouTube／Threads 連結）→ `blockquote.song-quote`（置頂引用一句話，淡底 `--surface2`＋暖琥珀左飾線 `--amber`）→ `.post`（貼文段落，末段為粗體結尾）→ `h3 關鍵歌詞`＋`ul.key-lines` → `.back-index`（↑ 回目錄）。
 
 ## 3. 風格與文案規則
 
 - 語氣：溫柔、真誠、不浮誇，像跟同好聊天，不寫論文。貼文是「心境」解讀，不是逐句講解。
 - 翻譯標準：意思第一、語氣第二、押韻第三，絕不硬押；先定整首歌的情感弧線再逐句譯，譯完以中文讀者角度重讀一遍。偶爾可用諧音梗。
 - 貼文格式：網站將個人抒發的一句話獨立為置頂 `blockquote.song-quote`（淡底 `--surface2`＋暖琥珀左飾線 `--amber`，第 1–13 首沿用原版文字，日後新曲撰寫可延續 Yo 與坂井泉水清澈溫柔的抒發語氣）；下方接歌詞解說正文，不要加「一件事：」標籤；結尾固定為「12/26 台北見。」（Yo 決定，不可改）。
-- 關鍵歌詞：每首 10–15 句，依歌中順序，每句對照 Oricon 歌詞頁核實；難字加平假名（全形括號，緊接漢字後）。「明日」在〈進化論〉讀 あした、在〈くるみ〉讀 あす——按歌決定，查 marumaru 歌詞。
+- 關鍵歌詞：每首 10–15 句，依歌中順序，每句對照 Oricon／UtaTen 歌詞頁核實；難字加平假名（全形括號，緊接漢字後）。「明日」在〈進化論〉讀 あした、在〈くるみ〉讀 あす——按歌決定。
 - 專輯／年份：務必對照專輯曲目表核實，絕不可憑記憶寫。（曾出錯：FIGHT CLUB 是《REFLECTION》2015，不是《IT'S A WONDERFUL WORLD》2002。）
-- 連結：Spotify 24 首全數已核實（對照專輯曲目表）；YouTube 只放官方（官方頻道或官方音源，15 首有）；Threads 連結只放 Yo 已發的貼文（第 1–15 首已全數發布並補齊）。
+- 連結：Spotify 24 首全數已核實（對照專輯曲目表）；YouTube 只放官方（官方頻道或官方音源，15 首有）；Threads 連結只放 Yo 已發的貼文（第 1–15 首已發布並回填；第 16–24 首待分批發布後逐批補上）。
 - 設計慣例（保留）：鼠尾草綠底＋白卡＋深綠重點色；標題 Noto Serif TC/JP，內文 Noto Sans TC；支援深色模式；唯讀站，不要加編輯按鈕；頁尾署名「Augu × 日和」＋「このサイトは、MF製作委員会の提供でお送りしました。」；GA4（G-PVSPS4723V）只在 GitHub Pages 版。
 - 避開：不要用 muse.ai 版網址（已棄用，GitHub Pages 才是正式版）；不要改結尾句；不要把未經 Yo 確認的內容上線。
 - 歡迎詞：首頁 blockquote，歌詞形式，最新版結尾是「一起來這個 Innocent world。」——Yo 會持續改詞，改前先問他。
@@ -48,29 +48,34 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 ## 4. 完成進度
 
-第 1–15 首已完成（第 1–12 首含貼文＋插圖＋IG 卡＋關鍵歌詞；第 13–15 首已完成貼文＋插圖＋關鍵歌詞，IG 卡另行製作）：
+全 24 首已完成上站（第 1–12 首含貼文＋插圖＋IG 卡＋關鍵歌詞；第 13–24 首已完成貼文＋插圖＋關鍵歌詞＋Threads JPEG 副本，IG 卡另行製作）：
 
-| # | 歌名 | 專輯（年） | 狀態 |
-|---|---|---|---|
-| 1 | キングスネークの憂鬱（王蛇的憂鬱） | 《産声》2026 | done |
-| 2 | FIGHT CLUB（鬥陣俱樂部） | 《REFLECTION》2015 | done |
-| 3 | ファスナー（拉鍊） | 《IT'S A WONDERFUL WORLD》2002 | done |
-| 4 | くるみ -for the film- 幸福な食卓（胡桃） | 《シフクノオト》2004 | done |
-| 5 | Saturday（星期六） | 《産声》2026 | done |
-| 6 | youthful days（青春歲月） | 《IT'S A WONDERFUL WORLD》2002 | done |
-| 7 | ウスバカゲロウ（薄翅蜉蝣） | 《産声》2026 | done |
-| 8 | Glastonbury（格拉斯頓伯里） | 《産声》2026 | done |
-| 9 | ロードムービー（公路電影） | 《Q》2000 | done |
-| 10 | 平熱（平常體溫） | 《産声》2026 | done |
-| 11 | 禁断の実（禁忌的果實） | 《産声》2026 | done |
-| 12 | 進化論（進化論） | 《REFLECTION》2015 | done |
-| 13 | Happy Song（快樂之歌） | 《[(an imitation) blood orange]》2012 | done |
-| 14 | 空也上人（空也上人） | 《産声》2026 | done |
-| 15 | Stupid hero（愚蠢的英雄） | 《産声》2026 | done |
-
-第 16 首以後（曲序固定，依演唱會歌單）：
-
-- 16 海にて、心は裸になりたがる《重力と呼吸》2018 · 17 皮膚呼吸《重力と呼吸》2018 · 18 I'LL BE《DISCOVERY》1999 · 19 Again《産声》2026 · 20 蘇生《IT'S A WONDERFUL WORLD》2002 · 21 産声《産声》2026 · 22 It's a wonderful world《IT'S A WONDERFUL WORLD》2002（安可）· 23 足音 ～Be Strong《REFLECTION》2015（安可）· 24 家族《産声》2026（安可）
+| # | 歌名 | 專輯（年） | 網站 | Threads |
+|---|---|---|---|---|
+| 1 | キングスネークの憂鬱（王蛇的憂鬱） | 《産声》2026 | done | done |
+| 2 | FIGHT CLUB（鬥陣俱樂部） | 《REFLECTION》2015 | done | done |
+| 3 | ファスナー（拉鍊） | 《IT'S A WONDERFUL WORLD》2002 | done | done |
+| 4 | くるみ -for the film- 幸福な食卓（胡桃） | 《シフクノオト》2004 | done | done |
+| 5 | Saturday（星期六） | 《産声》2026 | done | done |
+| 6 | youthful days（青春歲月） | 《IT'S A WONDERFUL WORLD》2002 | done | done |
+| 7 | ウスバカゲロウ（薄翅蜉蝣） | 《産声》2026 | done | done |
+| 8 | Glastonbury（格拉斯頓伯里） | 《産声》2026 | done | done |
+| 9 | ロードムービー（公路電影） | 《Q》2000 | done | done |
+| 10 | 平熱（平常體溫） | 《産声》2026 | done | done |
+| 11 | 禁断の実（禁忌的果實） | 《産声》2026 | done | done |
+| 12 | 進化論（進化論） | 《REFLECTION》2015 | done | done |
+| 13 | Happy Song（快樂之歌） | 《[(an imitation) blood orange]》2012 | done | done |
+| 14 | 空也上人（空也上人） | 《産声》2026 | done | done |
+| 15 | Stupid hero（愚蠢的英雄） | 《産声》2026 | done | done |
+| 16 | 海にて、心は裸になりたがる（在海邊，心想赤裸） | 《重力と呼吸》2018 | done | scheduled |
+| 17 | 皮膚呼吸（皮膚呼吸） | 《重力と呼吸》2018 | done | scheduled |
+| 18 | I'LL BE（我會在） | 《DISCOVERY》1999 | done | scheduled |
+| 19 | Again（再一次） | 《産声》2026 | done | scheduled |
+| 20 | 蘇生（甦生） | 《IT'S A WONDERFUL WORLD》2002 | done | scheduled |
+| 21 | 産声（產聲） | 《産声》2026 | done | scheduled |
+| 22 | It's a wonderful world（美好的世界）*安可* | 《IT'S A WONDERFUL WORLD》2002 | done | scheduled |
+| 23 | 足音 ～Be Strong（腳步聲 ～Be Strong）*安可* | 《REFLECTION》2015 | done | scheduled |
+| 24 | 家族（家族）*安可* | 《産声》2026 | done | scheduled |
 
 專輯分布（24 首／8 張，已完整列在頁底，不用改）：《産声》11、《IT'S A WONDERFUL WORLD》4、《REFLECTION》3、《重力と呼吸》2、《シフクノオト》1、《Q》1、《[(an imitation) blood orange]》1、《DISCOVERY》1。
 

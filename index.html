@@ -49,6 +49,7 @@
   .welcome p:last-child { font-weight:700; margin-bottom:0; }
   .hero-meta { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 0; padding:0; list-style:none; }
   .hero-meta li { background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:4px 14px; font-size:.9rem; }
+  .reading-note { max-width:46em; margin:14px 0 0 clamp(0px,4vw,48px); color:var(--muted); font-size:.95rem; }
 
   nav.index { padding:34px 0 6px; }
   nav.index h2, .rest h2 { font-family:var(--serif); font-size:1.45rem; margin:0 0 4px; }
@@ -183,6 +184,7 @@
       看完歌詞，又可以重新再愛上一次 Mr.Children。<br>
       一起來這個 Innocent world。</p>
     </blockquote>
+    <p class="reading-note">每首歌的解說都不短，別急，邊聽邊讀，一首一首慢慢來。</p>
   </header>
 
   <nav class="index" id="index" aria-label="歌單目錄">
@@ -1343,6 +1345,45 @@
       btn.textContent = '收起試聽';
     });
   });
+
+  if (typeof IntersectionObserver === 'function') {
+    var sent = new Set();
+    var timers = new Map();
+    var songs = document.querySelectorAll('article.song[id^="song-"]');
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var el = entry.target;
+        var id = el.id;
+        if (sent.has(id)) return;
+        var vh = window.innerHeight || document.documentElement.clientHeight;
+        var h = entry.boundingClientRect.height;
+        var visible = entry.isIntersecting && (
+          entry.intersectionRatio >= 0.5 ||
+          (h > vh && entry.intersectionRect.height >= vh * 0.5)
+        );
+        if (visible) {
+          if (!timers.has(id)) {
+            timers.set(id, setTimeout(function () {
+              timers.delete(id);
+              if (sent.has(id)) return;
+              sent.add(id);
+              observer.unobserve(el);
+              var num = parseInt(id.replace('song-', ''), 10);
+              var h2 = el.querySelector('h2');
+              var title = h2 ? h2.textContent.trim() : '';
+              if (typeof gtag === 'function') {
+                gtag('event', 'view_song', { song_number: num, song_title: title });
+              }
+            }, 3000));
+          }
+        } else if (timers.has(id)) {
+          clearTimeout(timers.get(id));
+          timers.delete(id);
+        }
+      });
+    }, { threshold: [0, 0.25, 0.5, 0.75] });
+    songs.forEach(function (el) { observer.observe(el); });
+  }
 })();
 </script>
 </body>

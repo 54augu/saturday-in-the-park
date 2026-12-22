@@ -14,6 +14,7 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 |---|---|
 | `index.html`（1349 行） | 整站：HTML + CSS + JS + 全部 24 首歌曲資料都嵌在裡面 |
 | `assets/icon.svg` | favicon（鼠尾草綠雙圈＋白色音符） |
+| `assets/og-banner.jpg` | 社群分享專屬縮圖（1200×630 `og:image`，CD 小本本＋台北公園草地＋Chicago 風格書寫體） |
 | `assets/img-01.webp`–`img-24.webp` | 第 1–24 首的解說插圖（webp） |
 | `assets/img-13.jpg`–`img-20.jpg` | 8 張專輯封面（jpg，依專輯重複使用） |
 | `assets/threads/img-13.jpg`–`img-24.jpg` | 供 Threads API 附圖發文用的公開 JPEG 副本 |
@@ -100,7 +101,7 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 - 工作標準：沒有「修訂版」——對話中定稿即為成品，直接寫入並讀回驗證；「已同步／已開始同步」不算完成，看到結果才算。
 - 數字先核實再發：曲序、專輯、年份、連結、計數，發出前對照來源確認，不要事後修正。
-- Threads：帳號 @augu（已串接 Meta 官方 Threads API）；貼文 500 字元上限，長文拆成串；連結段落另以回覆貼在主文下（已發貼文無法編輯，發出前須先經 Yo 確認）。固定回覆文案：「完成第 N 首了。\n\n邊聽邊想邊寫，順著橫濱場的歌單，一首一首慢慢走進歌詞的意境裡。\n還記得CD內頁的小本本嗎？ 找個時間慢慢感受吧。\n把這些都寫進網站了，給也想了解一下純真世界的原子們：\n\nhttps://tinyurl.com/saturday-in-the-park-tp」（《Atomic Heart》＋〈innocent world〉雙關）。第 13 首起已透過 Threads API 自動發布並回填網址。
+- Threads：帳號 @augu（已串接 Meta 官方 Threads API）；貼文 500 字元上限，長文拆成串；連結段落另以回覆貼在主文下（已發貼文無法編輯，發出前須先經 Yo 確認）。固定回覆文案：「還記得CD內頁的小本本嗎？ 找個時間慢慢感受吧。\nhttps://tinyurl.com/saturday-in-the-park-tp」。第 13 首起已透過 Threads API 自動發布並回填網址。
 - Facebook：Yo 的 Facebook 貼文是社團限定，不公開；網站連結以 Threads 為主。
 - 信箱：網站讀者信箱 saturdayintheparktp@gmail.com；助理信箱 hiyoriyo@muse.ai（Yo 個人用，不要混用）。
 

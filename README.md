@@ -9,6 +9,7 @@ Mr.Children Tour 2026「Saturday in the park」台北場歌單解析網站。24 
 
 ## 網站異動紀錄
 
+- 2026-12-22：依 §7.3 更新第 17 首〈皮膚呼吸〉為人味版正文與高架下冷色簡單線條彩色化插圖（`assets/img-17.webp`、`assets/threads/img-17.jpg`），完成第 17 首 Threads API 發布並回填貼文連結。
 - 2026-12-22：依 §7.3 更新第 16 首〈海にて、心は裸になりたがる〉為人味版正文與 1980s 日系復古普普網版印刷風插圖（`assets/img-16.webp`、`assets/threads/img-16.jpg`），更新 Threads 結尾回覆固定文案加入「還記得CD內頁的小本本嗎？ 找個時間慢慢感受吧。」，完成第 16 首 Threads API 發布並回填貼文連結。
 - 2026-12-21：依交接規格 §7.1 與 §7.2 新增兩項改進：① 加入 GA4 每首歌瀏覽追蹤（`IntersectionObserver` 偵測每首 `<article class="song">` 至少 50% 可見持續 3 秒以上時送出一次 `view_song` 事件，附 `song_number` 與 `song_title` 參數）；② 於首頁歡迎詞下方、歌單目錄之前加入開頭閱讀說明「每首歌的解說都不短，別急，邊聽邊讀，一首一首慢慢來。」。
 - 2026-12-20：批次完成第 16–24 首（含安可 3 首：〈海にて、心は裸になりたがる〉、〈皮膚呼吸〉、〈I'LL BE〉、〈Again〉、〈蘇生〉、〈産声〉、〈It's a wonderful world〉、〈足音 ～Be Strong〉、〈家族〉）解析、關鍵歌詞、置頂引用句、9 張解說插圖（`assets/img-16.webp`–`img-24.webp`）與 Threads 專用 JPEG 副本（`assets/threads/img-16.jpg`–`img-24.jpg`）；全 24 首歌單解析完整上線，移除頁尾待補清單並同步更新目錄、setlist.json 與 HANDOFF.md（Threads 第 16–24 首保留分天／分時段穩定發布）。

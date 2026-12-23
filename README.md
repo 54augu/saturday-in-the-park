@@ -9,6 +9,7 @@ Mr.Children Tour 2026「Saturday in the park」台北場歌單解析網站。24 
 
 ## 網站異動紀錄
 
+- 2026-12-23：依 §7.3 更新第 18 首〈I'LL BE〉為人味版正文，網站保留原版頂樓俯瞰微縮城市插圖（`assets/img-18.webp`），Threads 採用新版河濱堤防 1990s 手繪水粉仰拍圖（`assets/threads/img-18.jpg`）並啟用精簡兩行結尾回覆，完成第 18 首 Threads API 發布與貼文連結回填。
 - 2026-12-22：新增社群分享專屬縮圖 `assets/og-banner.jpg`（1200×630，CD 內頁小本本結合台北公園草地與 101 跨頁、致敬 Chicago 復古書寫體「Saturday in the park Taipei」），於 `index.html` `<head>` 補齊 Open Graph（`og:image` 等）與 Twitter Card 標籤（不更動首頁版面）；同步精簡 Threads 結尾回覆固定文案。
 - 2026-12-22：依 §7.3 更新第 17 首〈皮膚呼吸〉為人味版正文與高架下冷色簡單線條彩色化插圖（`assets/img-17.webp`、`assets/threads/img-17.jpg`），完成第 17 首 Threads API 發布並回填貼文連結。
 - 2026-12-22：依 §7.3 更新第 16 首〈海にて、心は裸になりたがる〉為人味版正文與 1980s 日系復古普普網版印刷風插圖（`assets/img-16.webp`、`assets/threads/img-16.jpg`），更新 Threads 結尾回覆固定文案加入「還記得CD內頁的小本本嗎？ 找個時間慢慢感受吧。」，完成第 16 首 Threads API 發布並回填貼文連結。

@@ -12,7 +12,7 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 | 檔案 | 內容 |
 |---|---|
-| `index.html`（1349 行） | 整站：HTML + CSS + JS + 全部 24 首歌曲資料都嵌在裡面 |
+| `index.html`（1407 行） | 整站：HTML + CSS + JS + 全部 24 首歌曲資料都嵌在裡面 |
 | `assets/icon.svg` | favicon（鼠尾草綠雙圈＋白色音符） |
 | `assets/og-banner.jpg` | 社群分享專屬縮圖（1200×630 `og:image`，CD 小本本＋台北公園草地＋Chicago 風格書寫體） |
 | `assets/img-01.webp`–`img-24.webp` | 第 1–24 首的解說插圖（webp） |
@@ -29,11 +29,11 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 `*` 為必填。
 
-- `number`*（int，1–24）、`title_ja`*（日文原名，含 `-for the film-` 等副標）、`title_zh`*（中文譯名）、`album`*、`album_year`*（int，**須對照專輯曲目表核實，不可憑記憶寫**）、`encore`（bool，22–24 為 true）、`note`（一句話，專輯／發行背景）、`quote`（置頂引用一句話，見 §3）、`post`*（貼文全文，見 §3）、`post_image`（解說插圖路徑）、`key_lines`*（陣列，10–15 句，見 §3）、`ig_card`（IG 卡圖路徑）、`status`（`done` / `pending`）、`verified`（bool）。
+- `number`*（int，1–24）、`title_ja`*（日文原名，含 `-for the film-` 等副標）、`title_zh`*（中文譯名）、`album`*、`album_year`*（int，**須對照專輯曲目表核實，不可憑記憶寫**）、`encore`（bool，22–24 為 true）、`note`（一句話，專輯／發行背景）、`quote`（置頂引用一句話，見 §3）、`post`*（貼文全文，見 §3）、`post_image`（解說插圖路徑）、`key_lines`*（陣列，10–15 句，見 §3）、`lyrics_url`（UtaTen 附平假名日文完整歌詞頁網址）、`ig_card`（IG 卡圖路徑）、`status`（`done` / `pending`）、`verified`（bool）。
 
 `key_lines` 每項：`{ "ja": "日文歌詞（難字後加全形括號平假名）", "zh": "中文翻譯" }`。
 
-網站 `index.html` 內每首歌是 `<article class="song" id="song-N">`，結構：`.song-media`（插圖）→ `.album-line`（專輯封面 thumb＋`第 N 首`＋`《專輯》· 年份`，安可曲附 `.encore` 標章）→ `h2[lang=ja]`（日文歌名）→ `.title-zh` → `.note` → `.listen`（試聽按鈕＋Spotify／YouTube／Threads 連結）→ `blockquote.song-quote`（置頂引用一句話，淡底 `--surface2`＋暖琥珀左飾線 `--amber`）→ `.post`（貼文段落，末段為粗體結尾）→ `h3 關鍵歌詞`＋`ul.key-lines` → `.back-index`（↑ 回目錄）。
+網站 `index.html` 內每首歌是 `<article class="song" id="song-N">`，結構：`.song-media`（插圖）→ `.album-line`（專輯封面 thumb＋`第 N 首`＋`《專輯》· 年份`，安可曲附 `.encore` 標章）→ `h2[lang=ja]`（日文歌名）→ `.title-zh` → `.note` → `.listen`（試聽按鈕＋Spotify／YouTube／Threads 連結）→ `blockquote.song-quote`（置頂引用一句話，淡底 `--surface2`＋暖琥珀左飾線 `--amber`）→ `.post`（貼文段落，末段為粗體結尾）→ `.key-lines-head`（`h3 關鍵歌詞`＋右側 `.lyrics-link` 連向 UtaTen 完整日文歌詞）＋`ul.key-lines` → `.back-index`（↑ 回目錄）。
 
 ## 3. 風格與文案規則
 
@@ -44,7 +44,7 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 - 貼文格式：網站將個人抒發的一句話獨立為置頂 `blockquote.song-quote`（淡底 `--surface2`＋暖琥珀左飾線 `--amber`，第 1–13 首沿用原版文字，日後新曲撰寫可延續 Yo 與坂井泉水清澈溫柔的抒發語氣）；下方接歌詞解說正文，不要加「一件事：」標籤；結尾固定為「12/26 台北見。」（Yo 決定，不可改）。
 - 關鍵歌詞：每首 10–15 句，依歌中順序，每句對照 Oricon／UtaTen 歌詞頁核實；難字加平假名（全形括號，緊接漢字後）。「明日」在〈進化論〉讀 あした、在〈くるみ〉讀 あす——按歌決定。
 - 專輯／年份：務必對照專輯曲目表核實，絕不可憑記憶寫。（曾出錯：FIGHT CLUB 是《REFLECTION》2015，不是《IT'S A WONDERFUL WORLD》2002。）
-- 連結：Spotify 24 首全數已核實（對照專輯曲目表）；YouTube 只放官方（官方頻道或官方音源，15 首有）；Threads 連結只放 Yo 已發的貼文（第 1–18 首已發布並回填；第 19–24 首待分批發布後逐批補上）。
+- 連結：Spotify 24 首全數已核實（對照專輯曲目表）；YouTube 只放官方（官方頻道或官方音源，15 首有）；日文完整歌詞 24 首全數已核實並連結至 UtaTen（附平假名，置於「關鍵歌詞」標題右側）；Threads 連結只放 Yo 已發的貼文（第 1–18 首已發布並回填；第 19–24 首待分批發布後逐批補上）。
 - 設計慣例（保留）：鼠尾草綠底＋白卡＋深綠重點色；標題 Noto Serif TC/JP，內文 Noto Sans TC；支援深色模式；唯讀站，不要加編輯按鈕；頁尾署名「Augu × 日和」＋「このサイトは、MF製作委員会の提供でお送りしました。」；GA4（G-PVSPS4723V）只在 GitHub Pages 版。
 - 避開：不要用 muse.ai 版網址（已棄用，GitHub Pages 才是正式版）；不要改結尾句；不要把未經 Yo 確認的內容上線。
 - 歡迎詞：首頁 blockquote，歌詞形式，最新版結尾是「一起來這個 Innocent world。」——Yo 會持續改詞，改前先問他。

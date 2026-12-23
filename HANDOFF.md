@@ -101,7 +101,7 @@ Repo：`54augu/saturday-in-the-park`（public）。GitHub Pages 由 `main` 分�
 
 - 工作標準：沒有「修訂版」——對話中定稿即為成品，直接寫入並讀回驗證；「已同步／已開始同步」不算完成，看到結果才算。
 - 數字先核實再發：曲序、專輯、年份、連結、計數，發出前對照來源確認，不要事後修正。
-- Threads：帳號 @augu（已串接 Meta 官方 Threads API）；貼文 500 字元上限，長文拆成串；連結段落另以回覆貼在主文下（已發貼文無法編輯，發出前須先經 Yo 確認）。固定回覆文案：「還記得CD內頁的小本本嗎？ 找個時間慢慢感受吧。\nhttps://tinyurl.com/saturday-in-the-park-tp」。第 13 首起已透過 Threads API 自動發布並回填網址。
+- Threads：帳號 @augu（已串接 Meta 官方 Threads API）；貼文 500 字元上限，長文拆成串；連結段落另以回覆貼在主文下（已發貼文無法編輯，發出前須先經 Yo 確認）。固定回覆文案：「還記得CD內頁的小本本嗎？ 找個時間慢慢感受吧。\nhttps://tinyurl.com/saturday-in-the-park-tp?v=2」（`?v=2` 用於略過 Meta 舊縮圖快取以顯示 `og-banner.jpg`）。第 13 首起已透過 Threads API 自動發布並回填網址。
 - Facebook：Yo 的 Facebook 貼文是社團限定，不公開；網站連結以 Threads 為主。
 - 信箱：網站讀者信箱 saturdayintheparktp@gmail.com；助理信箱 hiyoriyo@muse.ai（Yo 個人用，不要混用）。
 

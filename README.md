@@ -9,6 +9,7 @@ Mr.Children Tour 2026「Saturday in the park」台北場歌單解析網站。24 
 
 ## 網站異動紀錄
 
+- 2026-12-24：依 §7.3 更新第 23 首〈足音 ～Be Strong〉（安可第 2 首）為含經典日文原句之人味版正文與現代日系木刻版畫新插圖（`assets/img-23.webp`、`assets/threads/img-23.jpg`），完成第 23 首 Threads API 發布與貼文連結回填。
 - 2026-12-24：依 §7.3 更新第 20 首〈蘇生〉為人味版正文與明亮高角度窗邊筆記本＋三色稜鏡彩虹插圖（`assets/img-20.webp`、`assets/threads/img-20.jpg`），完成第 20 首 Threads API 發布與貼文連結回填。
 - 2026-12-23：依 §7.3 更新第 19 首〈Again〉為人味版正文與置頂引用句（沿用原版清晨陽台衝浪板插圖 `assets/img-19.webp`／`assets/threads/img-19.jpg`），完成第 19 首 Threads API 發布與貼文連結回填。
 - 2026-12-23：為全 24 首歌曲新增 UtaTen（附平假名標音）完整日文歌詞外連（置於各首「關鍵歌詞」標題右側，逐一核實皆為 HTTP 200 且曲目吻合），並同步更新 `setlist.json`（新增 `lyrics_url` 欄位）與 `HANDOFF.md`。

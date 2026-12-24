@@ -9,6 +9,7 @@ Mr.Children Tour 2026「Saturday in the park」台北場歌單解析網站。24 
 
 ## 網站異動紀錄
 
+- 2026-12-25：依 §7.3 更新第 21 首〈産声〉（本篇壓軸）為含經典日文原句之人味版正文，網站保留原版朝陽市立棒球場插圖（`assets/img-21.webp`），Threads 採用新版純白手工立體紙雕光影限定配圖（`assets/threads/img-21.jpg`），完成第 21 首 Threads API 發布與貼文連結回填。
 - 2026-12-24：依 §7.3 更新第 24 首〈家族〉（安可最終曲）為含經典日文原句之人味版正文與懷舊 35mm 底片寫真插圖（`assets/img-24.webp`、`assets/threads/img-24.jpg`），完成第 24 首 Threads API 發布與貼文連結回填。
 - 2026-12-24：依 §7.3 更新第 23 首〈足音 ～Be Strong〉（安可第 2 首）為含經典日文原句之人味版正文與現代日系木刻版畫新插圖（`assets/img-23.webp`、`assets/threads/img-23.jpg`），完成第 23 首 Threads API 發布與貼文連結回填。
 - 2026-12-24：依 §7.3 更新第 20 首〈蘇生〉為人味版正文與明亮高角度窗邊筆記本＋三色稜鏡彩虹插圖（`assets/img-20.webp`、`assets/threads/img-20.jpg`），完成第 20 首 Threads API 發布與貼文連結回填。
